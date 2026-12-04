@@ -5,23 +5,49 @@ CNET은 Mamba-3 상태를 이어 쓰며 네트워크 트래픽, 리소스 사용
 ## 주요 시사점
 
 - 기존 P40 비교에서 CUDA Graph를 적용한 FP32 요청의 중앙 지연은 **2.72ms에서 0.840ms**로 줄었습니다.
-- 공통 개발 평가 **690개 원점, 13개 타깃, 388,671셀**에서 선택한 모델의 강화 비 ML 상한 충족은 **0/12**였습니다. 독립 평가 성능은 미확정입니다.
 - 관측 시각, 실제 가용 시각, 예측 발행 시각을 구분합니다. 차트는 5분·15분 예측을 타깃 구간 종료 시각에 놓고 실제값과 같은 시점에서 비교합니다.
 - 공개 예제는 합성 입력으로 채택 모델의 공통 구조를 학습·검증합니다. 실제 운영 결합 모델을 재구성하려면 비공개 관측과 전문가 모델의 학습 결과물이 필요합니다.
 
+## 공통 개발 평가의 예측 오차
+
+채택한 CNET 모델과 비 ML 방법 19종을 같은 공통 개발 평가에서 비교했습니다. 전체 평가 범위는 개체 70개, 타깃 13개, 예측 원점 690개, 유효 셀 388,671개입니다. 각 행의 비 ML 값은 해당 지표에서 평가 가능한 방법 중 가장 낮은 오차입니다. 오차는 낮을수록 좋으며 차이는 `100 × (ML / 비 ML − 1)`입니다. nMAE는 정규화 평균 절대 오차이고, Q90 초과량은 실측이 Q90을 넘어선 크기를 정규화한 값입니다. 독립 평가는 미확정입니다. [채점 구현](cnet/scoring.py)
+
+| ID | 오차 지표 | CNET ML | 최우수 비 ML | 비 ML 방법 | ML 오차 차이 |
+| --- | --- | ---: | ---: | --- | ---: |
+| M01 | 에이전트 CPU nMAE | 0.01660167 | 0.01820161 | `historical-residual-selection` | -8.79% |
+| M02 | 에이전트 메모리(WSS) nMAE | 0.01526505 | 0.01546493 | `markov-state-residual` | -1.29% |
+| M03 | 에이전트 CPU Q90 핀볼 손실 | 0.00645234 | 0.00661485 | `historical-residual-selection` | -2.46% |
+| M04 | 에이전트 메모리 Q90 핀볼 손실 | 0.00406551 | 0.00442678 | `ewma10` | -8.16% |
+| M05 | 에이전트 CPU Q90 정규화 초과량 | 0.00280926 | 0.00079660 | `seasonal-naive-24h` | +252.66% |
+| M06 | 에이전트 메모리 Q90 정규화 초과량 | 0.00127618 | 0.00216386 | `last-value` | -41.02% |
+| M07 | 노드 트래픽 nMAE | 0.24623202 | 0.30349551 | `historical-residual-selection` | -18.87% |
+| M08 | 워크로드 트래픽 nMAE | 0.07193613 | 0.07357446 | `historical-residual-selection` | -2.23% |
+| M09 | 피크 트래픽 nMAE | 0.53496949 | 0.60234043 | `ewma40` | -11.18% |
+| M10 | 워크로드 CPU·메모리 nMAE | 0.03336157 | 0.03807035 | `ewma40` | -12.37% |
+| M11 | Cilium 드롭 nMAE | 0.29315249 | 0.29321409 | `rolling-quantile-60m` | -0.02% |
+| M12 | Cilium 드롭 Q90 핀볼 손실 | 0.15104670 | 0.15977924 | `markov-state-residual` | -5.47% |
+
 ## 작업과 결과 화면
 
-![실제 CNET 대시보드의 추론 흐름](docs/images/cnet-inference-flow.png)
+[![실측 및 Q50–Q90 밴드를 표시한 실제 CNET 예측 차트](docs/images/cnet-forecast.png)](docs/images/cnet-forecast.png)
 
-*실제 대시보드에서 수집, 병렬 모델·전문가 경로, 결합·보정과 발행을 보여주는 그래프 영역입니다.*
+*실시간 예측 탭의 5분 송신·수신 대역폭입니다. 실측이 들어온 구간에는 실제값을 보정 Q90 및 Q50–Q90 밴드와 함께 표시합니다.*
 
-![Kubeflow Pipelines 정기 실행 설정 화면](docs/images/kubeflow-run-settings.png)
+[![CNET 예측 오차 히트맵과 동일 표본 모델 비교](docs/images/cnet-accuracy.png)](docs/images/cnet-accuracy.png)
 
-*Kubeflow Pipelines의 실제 실행 설정 폼에 확인한 주기와 동시 실행 제한을 표시했습니다.*
+*예측 정확도 화면에서 지표별 오차와 동일 표본의 ML·비 ML 모델별 오차를 확인할 수 있습니다.*
 
-![Katib 실험 상세 화면](docs/images/katib-experiment-details.png)
+[![Cilium 제어 탭의 리소스 요청과 서비스 속도 권장값](docs/images/cnet-cilium-control.png)](docs/images/cnet-cilium-control.png)
 
-*실제 Katib UI에 지정한 CNET 다변량 TPE 실험의 성공 trial 14개를 표시했습니다. 내부 식별자는 치환했습니다.*
+*Cilium 제어 탭에 관측된 CPU·메모리 요청과 한도, 서비스 수신·송신 제한, ML 권장값을 표시했습니다. 운영 식별자는 치환했습니다.*
+
+[![실제 CNET 대시보드의 추론 흐름](docs/images/cnet-inference-flow.png)](docs/images/cnet-inference-flow.png)
+
+*실제 대시보드에서 수집, 병렬 모델·전문가 경로, 결합·보정과 발행을 보여주는 그래프입니다.*
+
+[![하이퍼파라미터 축 전체와 trial 16개를 표시한 Katib 실험 상세 화면](docs/images/katib-experiment-details.png)](docs/images/katib-experiment-details.png)
+
+*실제 Katib UI에 완료된 trial 16개와 하이퍼파라미터 축 11개, 목적값을 모두 표시했습니다. 수치 축에 관측 범위 기준 여백을 뒀으며 실험과 trial 식별자는 치환했습니다.*
 
 ## 로컬 재현
 

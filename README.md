@@ -5,23 +5,49 @@ CNET applies stateful Mamba-3 to network, resource, and Cilium drop telemetry. I
 ## Key findings
 
 - CUDA Graph brought the FP32 resident request median from **2.72 ms to 0.840 ms** in the historical P40 comparison. The FP32 path retains recurrent state across requests.
-- The common development benchmark covered **690 origins, 13 targets, and 388,671 scored cells**. The selected integrated model met **0 of 12** stricter non-ML ceilings. The independent evaluation remains unmeasured.
 - The production pipeline keeps **event time, observation availability, and forecast issuance** separate. A 5- or 15-minute forecast is placed at its target-window end. Actuals and non-ML comparisons use available, aligned measurements.
 - The public synthetic workflow fits and checks the reused forecasting core without cluster credentials. Recreating the complete fitted production pipeline requires its private data, expert parameters, and environment.
 
+## Forecast errors on the common development benchmark
+
+The selected CNET model and 19 non-ML methods were evaluated on the same development benchmark (70 entities, 13 targets, 690 forecast origins and 388,671 valid cells overall). Each row shows the lowest recorded applicable non-ML score for that metric. Lower is better. The last column shows `100 × (ML / non-ML − 1)`. nMAE is normalized mean absolute error. Q90 exceedance measures the normalized amount by which the observation exceeds Q90. Independent evaluation is pending. [Scoring implementation](cnet/scoring.py)
+
+| ID | Error metric | CNET ML | Best non-ML | Non-ML method | ML error difference |
+| --- | --- | ---: | ---: | --- | ---: |
+| M01 | Agent CPU nMAE | 0.01660167 | 0.01820161 | `historical-residual-selection` | -8.79% |
+| M02 | Agent memory (WSS) nMAE | 0.01526505 | 0.01546493 | `markov-state-residual` | -1.29% |
+| M03 | Agent CPU Q90 pinball loss | 0.00645234 | 0.00661485 | `historical-residual-selection` | -2.46% |
+| M04 | Agent memory Q90 pinball loss | 0.00406551 | 0.00442678 | `ewma10` | -8.16% |
+| M05 | Agent CPU normalized Q90 exceedance | 0.00280926 | 0.00079660 | `seasonal-naive-24h` | +252.66% |
+| M06 | Agent memory normalized Q90 exceedance | 0.00127618 | 0.00216386 | `last-value` | -41.02% |
+| M07 | Node traffic nMAE | 0.24623202 | 0.30349551 | `historical-residual-selection` | -18.87% |
+| M08 | Workload traffic nMAE | 0.07193613 | 0.07357446 | `historical-residual-selection` | -2.23% |
+| M09 | Peak traffic nMAE | 0.53496949 | 0.60234043 | `ewma40` | -11.18% |
+| M10 | Workload CPU and memory nMAE | 0.03336157 | 0.03807035 | `ewma40` | -12.37% |
+| M11 | Cilium drops nMAE | 0.29315249 | 0.29321409 | `rolling-quantile-60m` | -0.02% |
+| M12 | Cilium drops Q90 pinball loss | 0.15104670 | 0.15977924 | `markov-state-residual` | -5.47% |
+
 ## Project evidence
 
-![Captured CNET dashboard inference graph](docs/images/cnet-inference-flow.png)
+[![Actual CNET dashboard forecast charts with observed values and Q50–Q90 bands](docs/images/cnet-forecast.png)](docs/images/cnet-forecast.png)
 
-*Actual CNET dashboard graph. The capture shows telemetry ingestion, parallel recurrent and expert paths, calibration, and final output.*
+*Live CNET forecasts for 5-minute transmit and receive bandwidth. The observed line appears alongside calibrated Q90 and the Q50–Q90 band wherever measurements have arrived.*
 
-![Kubeflow recurring run trigger settings](docs/images/kubeflow-run-settings.png)
+[![CNET forecast-accuracy heatmap and common-sample model comparison](docs/images/cnet-accuracy.png)](docs/images/cnet-accuracy.png)
 
-*Kubeflow Pipelines recurring-run form with the observed trigger settings transcribed into the official UI. The public example pipeline has prepare, train, and review stages.*
+*The accuracy view groups errors by target and compares the ML model and named non-ML baselines on common samples.*
 
-![Katib experiment details for a completed CNET study](docs/images/katib-experiment-details.png)
+[![Cilium control tab with resource requests and network rate recommendations](docs/images/cnet-cilium-control.png)](docs/images/cnet-cilium-control.png)
 
-*Actual Katib Experiment details UI displaying the selected multivariate TPE study with 14 successful trials. Internal identifiers are replaced.*
+*The Cilium tab shows observed CPU and memory requests and limits, service RX/TX limits, and ML recommendations. Infrastructure identifiers are replaced.*
+
+[![Captured CNET dashboard inference graph](docs/images/cnet-inference-flow.png)](docs/images/cnet-inference-flow.png)
+
+*Actual CNET dashboard graph showing telemetry ingestion, parallel recurrent and expert paths, calibration, and final output.*
+
+[![Katib Experiment details with all 16 trial traces and all hyperparameter axes](docs/images/katib-experiment-details.png)](docs/images/katib-experiment-details.png)
+
+*The official Katib UI shows all 16 completed trials, all 11 hyperparameter axes, and the objective. Numeric axes have padding around the observed values. Experiment and trial identifiers are replaced.*
 
 ## Run locally
 

@@ -18,13 +18,13 @@
     },
     {
       "path": "README.ko.md",
-      "bytes": 2655,
-      "sha256": "a8fabe5752da2a70b0fe8df2efb2741651f47464b4057e8f4751f708bc7fb95a"
+      "bytes": 5332,
+      "sha256": "94bee5b67dbcbb95f3bafe283df4757f1cc2cda5c63dde10fee27d29aa50dd1d"
     },
     {
       "path": "README.md",
-      "bytes": 3735,
-      "sha256": "53858946211eb9b96ab61ee872ffe9a3f42fc145eaeaa3f31633add9573ba2ad"
+      "bytes": 6141,
+      "sha256": "61fde54c27e44088a18d4c6c8da82a55d806e1c32b76c79305914862db8a7fb7"
     },
     {
       "path": "UPSTREAM-LICENSE",
@@ -148,28 +148,38 @@
     },
     {
       "path": "docs/experiments.md",
-      "bytes": 3228,
-      "sha256": "f88187532b4f25f1cb244392083eeb7fb0337f6f13321ff44c98f517e8b37553"
+      "bytes": 3302,
+      "sha256": "5fc41d55872c04337edcfd37f467972c77fff05c450a8cbc9c713b4d2afc56bf"
+    },
+    {
+      "path": "docs/images/cnet-accuracy.png",
+      "bytes": 433819,
+      "sha256": "28edd5cab84b44eebf46e2bfc87edfee67e77888e4841de40fd0c0101a7acbdc"
+    },
+    {
+      "path": "docs/images/cnet-cilium-control.png",
+      "bytes": 491327,
+      "sha256": "8bfe2b5ad8e42a283de140dcdc836ba8e21fff01521e278687a5a02272bbb45f"
+    },
+    {
+      "path": "docs/images/cnet-forecast.png",
+      "bytes": 294406,
+      "sha256": "77a685afbc9f7d16bfec224345a2740aa61b45b174b04118c623d7219af6c15b"
     },
     {
       "path": "docs/images/cnet-inference-flow.png",
-      "bytes": 114164,
-      "sha256": "1c8cda67df385029b68406b42118263e8a5e11ba8a08a41122f59fce96156a04"
+      "bytes": 553646,
+      "sha256": "c436705b7a6ad88b6e5e89a23d74235fa44de96712438f9578ccf9cb24645ec6"
     },
     {
       "path": "docs/images/katib-experiment-details.png",
-      "bytes": 123349,
-      "sha256": "a2a682dec01b975e481af03f66781ddab18ea65ec28551e6f4d79722118498a2"
-    },
-    {
-      "path": "docs/images/kubeflow-run-settings.png",
-      "bytes": 26798,
-      "sha256": "bde2325d31774469ba9e37b03b034c154283527438a44db363c326fcb81bdc9e"
+      "bytes": 1102048,
+      "sha256": "1b63a0cb9c6c2c09ec9b37f015f303624b3918aaf85b8915d963e2fa303538c3"
     },
     {
       "path": "docs/licenses.md",
       "bytes": 2343,
-      "sha256": "0fc7df94f6aa2ed8d413081101b367793743b784197028414631c7b30c011b6e"
+      "sha256": "29c7b065e5b7bf9ee4902c63d0451a5ac55a451414cc358a28d4f0f95e701d09"
     },
     {
       "path": "docs/release.md",
@@ -183,8 +193,8 @@
     },
     {
       "path": "docs/verification.md",
-      "bytes": 1427,
-      "sha256": "c37044b74dfab135adfc8944a999ae19dfdfeec0a6c22d7976861679b93e5d3a"
+      "bytes": 1495,
+      "sha256": "ba28e6009e8fd9f35cdc4921f599de956e1120168760ac042bb73e2b27924a10"
     },
     {
       "path": "examples/__init__.py",
