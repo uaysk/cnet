@@ -1,0 +1,408 @@
+<svg width="1000" height="600" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 1000 600">
+<rect width="1000" height="600" x="0" y="0" fill="none"></rect>
+<path d="M80 492C80 492 128.3158 467.6388 150 460C170.3158 452.8433 214.3445 461.8867 220 442.6818C256.3445 319.2637 257.6428 62.9509 290 -15.4102C299.6428 -38.7628 346.8018 64.7792 360 103.6364C388.8018 188.4328 407.2584 389.0192 430 396.7682C449.2584 403.3304 469.5185 190.3319 500 151.3403C511.5185 136.6059 549.2912 218.256 570 217.6813C591.2912 217.0904 615.4067 160.6736 640 147.4551C657.4067 138.0993 698.186 128.9263 710 142.4338C740.186 176.9471 752.6699 288.1927 780 307.5243C794.6699 317.9008 825.684 252.9352 850 241.461C867.684 233.1163 920 241.461 920 241.461" fill="transparent" stroke="rgb(196,69,34)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 492C80 492 128.5252 468.3782 150 460C170.5252 451.9923 214.1896 457.1117 220 437.3801C256.1896 314.4827 259.5871 48.1965 290 -15.43C301.5871 -39.6713 336.4208 97.8412 360 144.4874C378.4208 180.9289 407.3321 257.6177 430 261.5291C449.3321 264.865 474.8392 191.4569 500 168.645C516.8392 153.3779 548.8049 135.1167 570 134.5993C590.8049 134.0914 618.5256 157.3354 640 165.2274C660.5256 172.7708 697.8072 169.9329 710 186.0505C739.8072 225.4526 759.1231 350.634 780 350.293C801.1231 349.9479 819.7298 219.7697 850 183.7634C861.7298 169.8108 920 183.7634 920 183.7634" fill="transparent" stroke="rgb(214,107,38)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 396C80 396 140.4238 333.6632 150 300C182.4238 186.0203 199.9137 -101.4681 220 -96.143C241.9137 -90.3335 261.5674 289.21 290 337.1151C303.5674 359.9744 331.2608 166.5812 360 139.7383C373.2608 127.3525 411.6301 211.09 430 206.3529C453.6301 200.2594 483.2178 95.1911 500 103.6364C525.2178 116.3266 539.7148 235.4746 570 276.8046C581.7148 292.7916 622.7268 301.8799 640 294.6931C664.7268 284.4052 684.9531 232.0425 710 218.5555C726.9531 209.4268 758.9994 219.191 780 219.3075C800.9994 219.424 829 219.3285 850 219.3322C871 219.3359 920 219.3322 920 219.3322" fill="transparent" stroke="rgb(203,83,36)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 492C80 492 138.1701 478.2 150 460C180.1701 413.584 201.5155 332.4751 220 276.6131C243.5155 205.5469 271.1391 29.0182 290 36.9061C313.1391 46.5832 333.8091 311.3863 360 335.1631C375.8091 349.5149 408.9453 164.1576 430 164.0015C450.9453 163.8462 469.6401 295.358 500 334.125C511.6401 348.9884 559.3159 356.9546 570 342.7694C601.3159 301.1914 610.6576 177.4362 640 148.2476C652.6576 135.6562 691.9352 208.6562 710 203.5026C733.9352 196.6744 759.1062 108.0863 780 108.3083C801.1062 108.5326 823.5258 186.7074 850 204.9901C865.5258 215.712 920 204.9901 920 204.9901" fill="transparent" stroke="rgb(208,93,37)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 300C80 300 131.5205 133.2716 150 140C173.5205 148.5639 201.049 357.7638 220 350.9744C243.049 342.7167 268.6355 91.3024 290 89.843C310.6355 88.4333 330.167 270.7006 360 341.4104C372.167 370.2485 419.1079 438.4532 430 421.6692C461.1079 373.7341 475.1025 143.3103 500 125.6802C517.1025 113.5698 540.1386 290.8039 570 322.534C582.1386 335.4321 626.7654 295.1343 640 274.4412C668.7654 229.465 681.9778 125.8515 710 103.6364C723.9778 92.5552 756.2444 151.6011 780 163.4537C798.2444 172.5566 828.8932 171.9752 850 173.488C870.8932 174.9855 920 173.488 920 173.488" fill="transparent" stroke="rgb(218,113,38)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 492C80 492 129.735 458.2983 150 460C171.735 461.8252 213.569 522.4717 220 503.7564C255.569 400.2437 254.9168 151.455 290 52.5732C296.9168 33.0784 350.6187 84.9336 360 109.1676C392.6187 193.4287 408.9958 414.2047 430 414.2237C450.9958 414.2428 471.895 142.8196 500 109.2946C513.895 92.72 544.8823 236.2691 570 247.2252C586.8823 254.589 616.5639 190.489 640 170.3609C658.5639 154.4173 698.696 113.3403 710 126.9863C740.696 164.0421 754.0156 321.9849 780 339.367C796.0156 350.0804 822.1463 244.2596 850 220.6379C864.1463 208.6409 920 220.6379 920 220.6379" fill="transparent" stroke="rgb(203,83,36)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 492C80 492 132.7618 358.7439 150 300C174.7618 215.6171 201.7732 3.0186 220 14.9108C243.7732 30.4218 260.6195 343.5757 290 391.3438C302.6195 411.8611 338.4145 286.8881 360 242.5288C380.4145 200.5759 409.7032 101.9008 430 103.6364C451.7032 105.4922 479 254.5002 500 254.5002C521 254.5002 540.4411 135.4889 570 103.6364C582.4411 90.2298 623.6204 93.7861 640 103.6364C665.6204 119.0439 686.2843 181.5593 710 187.8292C728.2843 192.6631 759.4527 139.7137 780 140.6489C801.4527 141.6254 826.5917 185.2472 850 194.2013C868.5917 201.3129 920 194.2013 920 194.2013" fill="transparent" stroke="rgb(211,100,37)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 204C80 204 137.5345 492.8466 150 460C179.5345 382.1764 199.9276 -173.2808 220 -164.9006C241.9276 -155.7458 258.5233 413.9866 290 518.45C300.5233 553.3742 333.7614 318.4392 360 299.725C375.7614 288.4834 415.668 432.7326 430 418.5973C457.668 391.3091 476.8583 170.1641 500 161.6467C518.8583 154.7058 546.5302 358.8505 570 367.0697C588.5302 373.559 615.1672 255.3655 640 210.675C657.1672 179.78 691.348 110.4344 710 115.1181C733.348 120.981 759.6992 247.4952 780 245.8303C801.6992 244.0507 820.8671 133.2258 850 103.6364C862.8671 90.5676 920 103.6364 920 103.6364" fill="transparent" stroke="rgb(239,159,42)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 300C80 300 138.6689 285.7506 150 300C180.6689 338.5675 194.7441 463.1109 220 476.0564C236.7441 484.639 263.254 394.596 290 371.7604C305.254 358.7366 340.5041 364.7774 360 356.5252C382.5041 346.9997 414.5567 331.0116 430 312.5015C456.5567 280.671 483.3117 179.1603 500 188.7235C525.3117 203.2282 548.1117 389.819 570 392.728C590.1117 395.4008 613.7835 260.1397 640 207.3294C655.7835 175.5351 688.861 111.0062 710 110.7126C730.861 110.4229 753.8244 185.2711 780 205.385C795.8244 217.5448 828.8245 216.3394 850 218.2916C870.8245 220.2114 920 218.2916 920 218.2916" fill="transparent" stroke="rgb(204,84,36)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 204C80 204 131.9608 305.8547 150 300C173.9608 292.2235 205.0772 144.0425 220 158.5626C247.0772 184.9091 268.067 432.2744 290 436.222C310.067 439.8337 327.4156 235.8102 360 183.7602C369.4156 168.7199 419.1921 194.3846 430 212.5877C461.1921 265.1228 470.1597 387.1665 500 419.5545C512.1597 432.7524 557.6497 387.2093 570 364.5407C599.6497 310.1194 608.5216 204.7855 640 162.5883C650.5216 148.484 689.1904 171.8018 710 176.869C731.1904 182.0288 760.4517 200.2824 780 196.6783C802.4517 192.5389 827.1464 158.5044 850 151.0572C869.1464 144.8181 920 151.0572 920 151.0572" fill="transparent" stroke="rgb(225,128,40)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 300C80 300 138.5622 285.8294 150 300C180.5622 337.8646 206.9307 495.3544 220 473.4508C248.9307 424.964 267.0158 77.3098 290 65.365C309.0158 55.4827 325.4063 323.2407 360 400.6938C367.4063 417.276 416.7452 394.4085 430 378.8158C458.7452 345.0003 478.9645 236.0894 500 235.9996C520.9645 235.9102 547.5851 374.5822 570 378.2182C589.5851 381.3952 615.2554 291.594 640 258.7098C657.2554 235.7782 690.6322 213.619 710 192.1658C732.6322 167.0969 762.0251 97.8466 780 103.6364C804.0251 111.3749 821.3123 209.8791 850 237.2603C863.3123 249.9663 920 237.2603 920 237.2603" fill="transparent" stroke="rgb(198,72,35)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 492C80 492 129.3967 245.6774 150 140C171.3967 30.2529 197.6637 -218.8196 220 -226.0815C239.6637 -232.4746 268.754 -1.6319 290 94.4831C310.754 188.3721 326.6213 343.23 360 407.2651C368.6213 423.8047 409.3145 362.3928 430 363.0655C451.3145 363.7587 489.9292 427.1029 500 411.8179C531.9292 363.3574 545.0544 166.6353 570 150.5807C587.0544 139.6048 609.9266 289.6461 640 321.7163C651.9266 334.4349 691.4612 294.7014 710 299.8767C733.4612 306.4262 768.5853 375.2849 780 360.7988C810.5853 321.984 817.2265 178.0608 850 122.2073C859.2265 106.4833 920 122.2073 920 122.2073" fill="transparent" stroke="rgb(234,147,41)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 300C80 300 138.7694 285.6767 150 300C180.7694 339.2425 203.3589 491.0569 220 478.5528C245.3589 459.4981 265.4928 210.0751 290 194.8041C307.4928 183.904 328.8072 351.5403 360 391.3155C370.8072 405.0963 419.7126 390.1888 430 373.3241C461.7126 321.3361 477.2422 167.7598 500 161.8065C519.2422 156.7728 544.0344 321.4961 570 336.7008C586.0344 346.0901 615.5745 268.0038 640 243.7867C657.5745 226.3622 687.2729 207.254 710 197.8954C729.2729 189.9591 762.5029 178.7864 780 186.137C804.5029 196.4308 825.3553 244.2869 850 256.7102C867.3553 265.4588 920 256.7102 920 256.7102" fill="transparent" stroke="rgb(192,59,34)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 108C80 108 114.8565 371.2147 150 460C156.8565 477.3221 210.0976 476.8425 220 461.6912C252.0976 412.5802 258.0469 291.8997 290 245.7924C300.0469 231.295 339.7814 253.0801 360 259.6757C381.7814 266.7811 416.8459 302.8864 430 291.4626C458.8459 266.4115 483.8011 125.8432 500 138.0929C525.8011 157.6039 547.8663 392.8084 570 397.3319C589.8663 401.392 616.2215 176.8476 640 166.7051C658.2215 158.9329 681.5803 313.8322 710 337.6163C723.5803 348.9814 761.0004 302.1169 780 283.8694C803.0004 261.7796 824.6255 217.7874 850 203.1588C866.6255 193.5742 920 203.1588 920 203.1588" fill="transparent" stroke="rgb(208,94,37)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 300C80 300 137.657 286.5168 150 300C179.657 332.3968 204.6212 467.1777 220 452.9333C246.6212 428.2757 262.1069 200.8224 290 170.3267C304.1069 154.9035 338.0255 261.5681 360 299.8705C380.0255 334.7756 411.998 420.7984 430 414.3519C453.998 405.7582 473.6476 265.6849 500 249.7363C515.6476 240.2663 549.024 329.6715 570 329.6232C591.024 329.5748 615.0231 260.3174 640 249.414C657.0231 241.9827 690.5031 272.2504 710 268.5075C732.5031 264.1876 758.5841 235.6485 780 222.5379C800.5841 209.9365 827.5359 189.1769 850 182.8008C869.5359 177.2558 920 182.8008 920 182.8008" fill="transparent" stroke="rgb(215,107,38)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M80 492C80 492 129.1433 469.902 150 460C171.1433 449.9619 213.7226 446.7385 220 425.533C255.7226 304.8602 258.763 54.5496 290 -12.9276C300.763 -36.1777 345.5505 79.8411 360 123.1086C387.5505 205.6058 409.5273 408.5478 430 406.2879C451.5273 403.9115 471.9258 140.4499 500 107.6542C513.9258 91.3864 544.4724 230.6628 570 242.7427C586.4724 250.5376 616.4375 190.8164 640 173.9034C658.4375 160.669 699.3841 128.268 710 142.2512C741.3841 183.5901 753.9673 340.53 780 358.3104C795.9673 369.2162 822.0466 261.9196 850 237.872C864.0466 225.788 920 237.872 920 237.872" fill="transparent" stroke="rgb(197,71,35)" stroke-width="2" stroke-opacity="0.5" class="zr0-cls-0"></path>
+<path d="M-5 -487l50 0l0 492l-50 0Z" transform="translate(915 545)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#ccc" stroke-width="0" class="zr0-cls-1"></path>
+<g clip-path="url(#zr0-c0)">
+<polygon points="0 0 40 0 40 482 0 482" transform="matrix(1,0,0,-1,915,545)" fill="url(#zr0-g0)" class="zr0-cls-3"></polygon>
+<polygon points="0 0 40 0 40 482 0 482" transform="matrix(1,0,0,-1,915,545)" fill="url(#zr0-g1)" class="zr0-cls-4"></polygon>
+</g>
+<path d="M80.5 540L80.5 60" fill="transparent" stroke="#6E7079" stroke-linecap="round" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="-6" transform="translate(80 45)" fill="#6E7079">recipe</text>
+<path d="M150.5 540L150.5 60" fill="transparent" stroke="#6E7079" stroke-linecap="round" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" xml:space="preserve" y="-6" transform="translate(150 45)" fill="#6E7079">loss space</text>
+<path d="M220.5 540L220.5 60" fill="transparent" stroke="#6E7079" stroke-linecap="round" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" xml:space="preserve" y="-6" transform="translate(220 45)" fill="#6E7079">lr log 10</text>
+<path d="M290.5 540L290.5 60" fill="transparent" stroke="#6E7079" stroke-linecap="round" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" xml:space="preserve" y="-6" transform="translate(290 45)" fill="#6E7079">weight de...</text>
+<path d="M360.5 540L360.5 60" fill="transparent" stroke="#6E7079" stroke-linecap="round" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" xml:space="preserve" y="-6" transform="translate(360 45)" fill="#6E7079">q 90 weight</text>
+<path d="M430.5 540L430.5 60" fill="transparent" stroke="#6E7079" stroke-linecap="round" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" xml:space="preserve" y="-6" transform="translate(430 45)" fill="#6E7079">agent cpu...</text>
+<path d="M500.5 540L500.5 60" fill="transparent" stroke="#6E7079" stroke-linecap="round" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" xml:space="preserve" y="-6" transform="translate(500 45)" fill="#6E7079">agent wss...</text>
+<path d="M570.5 540L570.5 60" fill="transparent" stroke="#6E7079" stroke-linecap="round" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" xml:space="preserve" y="-6" transform="translate(570 45)" fill="#6E7079">drop weig...</text>
+<path d="M640.5 540L640.5 60" fill="transparent" stroke="#6E7079" stroke-linecap="round" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" xml:space="preserve" y="-6" transform="translate(640 45)" fill="#6E7079">workload ...</text>
+<path d="M710.5 540L710.5 60" fill="transparent" stroke="#6E7079" stroke-linecap="round" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" xml:space="preserve" y="-6" transform="translate(710 45)" fill="#6E7079">node traff...</text>
+<path d="M780.5 540L780.5 60" fill="transparent" stroke="#6E7079" stroke-linecap="round" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" xml:space="preserve" y="-6" transform="translate(780 45)" fill="#6E7079">traffic cu...</text>
+<path d="M850.5 540L850.5 60" fill="transparent" stroke="#6E7079" stroke-linecap="round" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="-6" transform="translate(850 45)" fill="#6E7079">objective</text>
+<path d="M80 540.5L85 540.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M80 444.5L85 444.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M80 348.5L85 348.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M80 252.5L85 252.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M80 156.5L85 156.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M80 60.5L85 60.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M150 540.5L155 540.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M150 380.5L155 380.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M150 220.5L155 220.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M150 60.5L155 60.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M220 540.5L225 540.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M220 439.5L225 439.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M220 338.5L225 338.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M220 238.5L225 238.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M220 137.5L225 137.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M290 540.5L295 540.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M290 452.5L295 452.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M290 365.5L295 365.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M290 278.5L295 278.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M290 190.5L295 190.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M290 103.5L295 103.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M360 540.5L365 540.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M360 447.5L365 447.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M360 354.5L365 354.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M360 262.5L365 262.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M360 169.5L365 169.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M360 76.5L365 76.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M430 540.5L435 540.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M430 404.5L435 404.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M430 269.5L435 269.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M430 133.5L435 133.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M500 540.5L505 540.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M500 414.5L505 414.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M500 289.5L505 289.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M500 164.5L505 164.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M570 540.5L575 540.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M570 452.5L575 452.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M570 363.5L575 363.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M570 275.5L575 275.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M570 187.5L575 187.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M570 99.5L575 99.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M640 540.5L645 540.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M640 459.5L645 459.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M640 378.5L645 378.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M640 297.5L645 297.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M640 216.5L645 216.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M640 135.5L645 135.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M710 540.5L715 540.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M710 443.5L715 443.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M710 346.5L715 346.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M710 249.5L715 249.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M710 152.5L715 152.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M780 540.5L785 540.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M780 430.5L785 430.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M780 320.5L785 320.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M780 210.5L785 210.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M780 100.5L785 100.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M850 540.5L855 540.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M850 413.5L855 413.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M850 286.5L855 286.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<path d="M850 160.5L855 160.5" fill="transparent" stroke="#6E7079" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(88 492)" fill="#6E7079">width32_state32</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(88 396)" fill="#6E7079">graph_count</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(88 300)" fill="#6E7079">burn96</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(88 204)" fill="#6E7079">reference</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(88 108)" fill="#6E7079">ewma40</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(158 460)" fill="#6E7079">log</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(158 300)" fill="#6E7079">normalized</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(158 140)" fill="#6E7079">normalized-plus-log</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(228 540)" fill="#6E7079">-3.6</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(228 439.2529)" fill="#6E7079">-3.5</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(228 338.5057)" fill="#6E7079">-3.4</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(228 237.7586)" fill="#6E7079">-3.3</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(228 137.0114)" fill="#6E7079">-3.2</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(298 540)" fill="#6E7079">-3</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(298 452.6847)" fill="#6E7079">-2.8</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(298 365.3694)" fill="#6E7079">-2.6</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(298 278.054)" fill="#6E7079">-2.4</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(298 190.7387)" fill="#6E7079">-2.2</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(298 103.4234)" fill="#6E7079">-2</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(368 540)" fill="#6E7079">0</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(368 447.2728)" fill="#6E7079">0.2</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(368 354.5457)" fill="#6E7079">0.4</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(368 261.8185)" fill="#6E7079">0.6</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(368 169.0913)" fill="#6E7079">0.8</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(368 76.3642)" fill="#6E7079">1</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(438 540)" fill="#6E7079">0</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(438 404.519)" fill="#6E7079">1</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(438 269.038)" fill="#6E7079">2</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(438 133.557)" fill="#6E7079">3</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(508 540)" fill="#6E7079">0</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(508 414.7406)" fill="#6E7079">1</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(508 289.4812)" fill="#6E7079">2</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(508 164.2219)" fill="#6E7079">3</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(578 540)" fill="#6E7079">0</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(578 451.8069)" fill="#6E7079">0.5</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(578 363.6139)" fill="#6E7079">1</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(578 275.4208)" fill="#6E7079">1.5</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(578 187.2277)" fill="#6E7079">2</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(578 99.0347)" fill="#6E7079">2.5</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(648 540)" fill="#6E7079">0</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(648 459.0618)" fill="#6E7079">0.3</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(648 378.1236)" fill="#6E7079">0.6</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(648 297.1854)" fill="#6E7079">0.9</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(648 216.2473)" fill="#6E7079">1.2</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(648 135.3091)" fill="#6E7079">1.5</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(718 540)" fill="#6E7079">0</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(718 442.9406)" fill="#6E7079">0.5</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(718 345.8813)" fill="#6E7079">1</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(718 248.8219)" fill="#6E7079">1.5</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(718 151.7625)" fill="#6E7079">2</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(788 540)" fill="#6E7079">0</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(788 430.1445)" fill="#6E7079">0.5</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(788 320.289)" fill="#6E7079">1</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(788 210.4336)" fill="#6E7079">1.5</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(788 100.5781)" fill="#6E7079">2</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(858 540)" fill="#6E7079">0</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(858 413.3208)" fill="#6E7079">1</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(858 286.6416)" fill="#6E7079">2</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(858 159.9624)" fill="#6E7079">3</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(1000920 540)" fill="#6E7079">0</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(1000920 413.3208)" fill="#6E7079">1</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(1000920 286.6416)" fill="#6E7079">2</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(1000920 159.9624)" fill="#6E7079">3</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(1000920 60)" fill="#6E7079">3.78909899951</text>
+<defs >
+<clipPath id="zr0-c0">
+<path d="M3 0L37 0A3 3 0 0 1 40 3L40 479A3 3 0 0 1 37 482L3 482A3 3 0 0 1 0 479L0 3A3 3 0 0 1 3 0" transform="matrix(1,0,0,-1,915,545)" fill="#000" class="zr0-cls-2"></path>
+</clipPath>
+<linearGradient gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1" id="zr0-g0">
+<stop offset="0%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="1%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="2%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="3%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="4%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="5%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="6%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="7.000000000000001%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="8%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="9%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="10%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="11%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="12%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="13%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="14.000000000000002%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="15%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="16%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="17%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="18%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="19%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="20%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="21%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="22%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="23%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="24%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="25%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="26%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="27%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="28.000000000000004%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="28.999999999999996%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="30%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="31%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="32%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="33%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="34%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="35%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="36%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="37%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="38%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="39%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="40%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="41%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="42%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="43%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="44%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="45%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="46%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="47%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="48%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="49%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="50%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="51%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="52%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="53%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="54%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="55.00000000000001%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="56.00000000000001%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="56.99999999999999%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="57.99999999999999%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="59%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="60%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="61%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="62%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="63%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="64%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="65%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="66%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="67%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="68%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="69%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="70%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="71%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="72%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="73%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="74%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="75%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="76%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="77%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="78%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="79%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="80%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="81%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="82%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="83%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="84%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="85%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="86%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="87%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="88%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="89%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="90%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="91%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="92%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="93%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="94%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="95%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="96%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="97%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="98%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="99%" stop-color="rgb(170,170,170)"></stop>
+<stop offset="100%" stop-color="rgb(170,170,170)"></stop>
+</linearGradient>
+<linearGradient gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1" id="zr0-g1">
+<stop offset="0%" stop-color="rgb(26,42,108)"></stop>
+<stop offset="1%" stop-color="rgb(29,42,106)"></stop>
+<stop offset="2%" stop-color="rgb(32,42,105)"></stop>
+<stop offset="3%" stop-color="rgb(35,41,103)"></stop>
+<stop offset="4%" stop-color="rgb(38,41,102)"></stop>
+<stop offset="5%" stop-color="rgb(41,41,100)"></stop>
+<stop offset="6%" stop-color="rgb(44,41,99)"></stop>
+<stop offset="7.000000000000001%" stop-color="rgb(47,40,97)"></stop>
+<stop offset="8%" stop-color="rgb(50,40,96)"></stop>
+<stop offset="9%" stop-color="rgb(53,40,94)"></stop>
+<stop offset="10%" stop-color="rgb(56,40,93)"></stop>
+<stop offset="11%" stop-color="rgb(59,40,91)"></stop>
+<stop offset="12%" stop-color="rgb(62,39,90)"></stop>
+<stop offset="13%" stop-color="rgb(66,39,88)"></stop>
+<stop offset="14.000000000000002%" stop-color="rgb(69,39,86)"></stop>
+<stop offset="15%" stop-color="rgb(72,39,85)"></stop>
+<stop offset="16%" stop-color="rgb(75,38,83)"></stop>
+<stop offset="17%" stop-color="rgb(78,38,82)"></stop>
+<stop offset="18%" stop-color="rgb(81,38,80)"></stop>
+<stop offset="19%" stop-color="rgb(84,38,79)"></stop>
+<stop offset="20%" stop-color="rgb(87,38,77)"></stop>
+<stop offset="21%" stop-color="rgb(90,37,76)"></stop>
+<stop offset="22%" stop-color="rgb(93,37,74)"></stop>
+<stop offset="23%" stop-color="rgb(96,37,73)"></stop>
+<stop offset="24%" stop-color="rgb(99,37,71)"></stop>
+<stop offset="25%" stop-color="rgb(102,37,70)"></stop>
+<stop offset="26%" stop-color="rgb(105,36,68)"></stop>
+<stop offset="27%" stop-color="rgb(108,36,66)"></stop>
+<stop offset="28.000000000000004%" stop-color="rgb(111,36,65)"></stop>
+<stop offset="28.999999999999996%" stop-color="rgb(114,36,63)"></stop>
+<stop offset="30%" stop-color="rgb(117,35,62)"></stop>
+<stop offset="31%" stop-color="rgb(120,35,60)"></stop>
+<stop offset="32%" stop-color="rgb(123,35,59)"></stop>
+<stop offset="33%" stop-color="rgb(126,35,57)"></stop>
+<stop offset="34%" stop-color="rgb(129,35,56)"></stop>
+<stop offset="35%" stop-color="rgb(132,34,54)"></stop>
+<stop offset="36%" stop-color="rgb(135,34,53)"></stop>
+<stop offset="37%" stop-color="rgb(138,34,51)"></stop>
+<stop offset="38%" stop-color="rgb(142,34,49)"></stop>
+<stop offset="39%" stop-color="rgb(145,33,48)"></stop>
+<stop offset="40%" stop-color="rgb(148,33,46)"></stop>
+<stop offset="41%" stop-color="rgb(151,33,45)"></stop>
+<stop offset="42%" stop-color="rgb(154,33,43)"></stop>
+<stop offset="43%" stop-color="rgb(157,33,42)"></stop>
+<stop offset="44%" stop-color="rgb(160,32,40)"></stop>
+<stop offset="45%" stop-color="rgb(163,32,39)"></stop>
+<stop offset="46%" stop-color="rgb(166,32,37)"></stop>
+<stop offset="47%" stop-color="rgb(169,32,36)"></stop>
+<stop offset="48%" stop-color="rgb(172,31,34)"></stop>
+<stop offset="49%" stop-color="rgb(175,31,33)"></stop>
+<stop offset="50%" stop-color="rgb(178,31,31)"></stop>
+<stop offset="51%" stop-color="rgb(180,34,31)"></stop>
+<stop offset="52%" stop-color="rgb(181,37,32)"></stop>
+<stop offset="53%" stop-color="rgb(183,40,32)"></stop>
+<stop offset="54%" stop-color="rgb(184,43,32)"></stop>
+<stop offset="55.00000000000001%" stop-color="rgb(186,47,32)"></stop>
+<stop offset="56.00000000000001%" stop-color="rgb(187,50,33)"></stop>
+<stop offset="56.99999999999999%" stop-color="rgb(189,53,33)"></stop>
+<stop offset="57.99999999999999%" stop-color="rgb(190,56,33)"></stop>
+<stop offset="59%" stop-color="rgb(192,59,34)"></stop>
+<stop offset="60%" stop-color="rgb(193,62,34)"></stop>
+<stop offset="61%" stop-color="rgb(195,65,34)"></stop>
+<stop offset="62%" stop-color="rgb(196,68,34)"></stop>
+<stop offset="63%" stop-color="rgb(198,72,35)"></stop>
+<stop offset="64%" stop-color="rgb(199,75,35)"></stop>
+<stop offset="65%" stop-color="rgb(201,78,35)"></stop>
+<stop offset="66%" stop-color="rgb(202,81,35)"></stop>
+<stop offset="67%" stop-color="rgb(204,84,36)"></stop>
+<stop offset="68%" stop-color="rgb(205,87,36)"></stop>
+<stop offset="69%" stop-color="rgb(207,90,36)"></stop>
+<stop offset="70%" stop-color="rgb(208,93,37)"></stop>
+<stop offset="71%" stop-color="rgb(210,97,37)"></stop>
+<stop offset="72%" stop-color="rgb(211,100,37)"></stop>
+<stop offset="73%" stop-color="rgb(213,103,37)"></stop>
+<stop offset="74%" stop-color="rgb(214,106,38)"></stop>
+<stop offset="75%" stop-color="rgb(216,109,38)"></stop>
+<stop offset="76%" stop-color="rgb(217,112,38)"></stop>
+<stop offset="77%" stop-color="rgb(219,115,39)"></stop>
+<stop offset="78%" stop-color="rgb(220,118,39)"></stop>
+<stop offset="79%" stop-color="rgb(222,121,39)"></stop>
+<stop offset="80%" stop-color="rgb(223,125,39)"></stop>
+<stop offset="81%" stop-color="rgb(225,128,40)"></stop>
+<stop offset="82%" stop-color="rgb(226,131,40)"></stop>
+<stop offset="83%" stop-color="rgb(228,134,40)"></stop>
+<stop offset="84%" stop-color="rgb(229,137,41)"></stop>
+<stop offset="85%" stop-color="rgb(231,140,41)"></stop>
+<stop offset="86%" stop-color="rgb(232,143,41)"></stop>
+<stop offset="87%" stop-color="rgb(234,146,41)"></stop>
+<stop offset="88%" stop-color="rgb(235,150,42)"></stop>
+<stop offset="89%" stop-color="rgb(237,153,42)"></stop>
+<stop offset="90%" stop-color="rgb(238,156,42)"></stop>
+<stop offset="91%" stop-color="rgb(240,159,42)"></stop>
+<stop offset="92%" stop-color="rgb(241,162,43)"></stop>
+<stop offset="93%" stop-color="rgb(243,165,43)"></stop>
+<stop offset="94%" stop-color="rgb(244,168,43)"></stop>
+<stop offset="95%" stop-color="rgb(246,171,44)"></stop>
+<stop offset="96%" stop-color="rgb(247,175,44)"></stop>
+<stop offset="97%" stop-color="rgb(249,178,44)"></stop>
+<stop offset="98%" stop-color="rgb(250,181,44)"></stop>
+<stop offset="99%" stop-color="rgb(252,184,45)"></stop>
+<stop offset="100%" stop-color="rgb(253,187,45)"></stop>
+</linearGradient>
+</defs>
+<style ><![CDATA[
+.zr0-cls-0:hover {
+cursor:pointer;
+stroke-width:3;
+}
+.zr0-cls-1:hover {
+pointer-events:none;
+}
+.zr0-cls-2:hover {
+cursor:pointer;
+fill:rgba(0,0,0,1);
+}
+.zr0-cls-3:hover {
+cursor:pointer;
+fill:[object Object];
+}
+.zr0-cls-4:hover {
+cursor:pointer;
+fill:[object Object];
+}
+
+]]>
+
+</style>
+</svg>

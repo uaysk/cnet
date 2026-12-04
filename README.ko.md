@@ -34,9 +34,9 @@ CNET은 상태를 유지하는 Mamba-3의 세 분기에 TSMixer와 전문가 모
 
 *실제 대시보드에서 수집, 병렬 모델·전문가 경로, 결합·보정과 발행을 보여주는 그래프입니다.*
 
-[![하이퍼파라미터 축 전체와 trial 16개를 표시한 Katib 실험 상세 화면](docs/images/katib-experiment-details-full.png)](docs/images/katib-experiment-details-full.png)
+[![Katib 실험 상세의 평행좌표 그래프](docs/images/katib-experiment-details.svg)](docs/images/katib-experiment-details.svg)
 
-*실제 Katib UI에 완료된 trial 16개를 Objective부터 Traffic current load weight까지 12개 축으로 표시했습니다. 수치 축에 관측 범위 기준 여백을 뒀으며 실험과 trial 식별자는 치환했습니다.*
+*Katib 실험 상세 화면에서 내보낸 평행좌표 그래프입니다.*
 
 ## 로컬 재현
 

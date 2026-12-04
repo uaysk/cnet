@@ -34,9 +34,9 @@ The common development benchmark covered 70 entities, 13 targets, 690 forecast o
 
 *Actual CNET dashboard graph showing telemetry ingestion, parallel recurrent and expert paths, calibration, and final output.*
 
-[![Katib Experiment details with all 16 trial traces and all hyperparameter axes](docs/images/katib-experiment-details-full.png)](docs/images/katib-experiment-details-full.png)
+[![Katib parallel coordinates chart](docs/images/katib-experiment-details.svg)](docs/images/katib-experiment-details.svg)
 
-*The official Katib UI shows all 16 completed trial traces across Objective and the 11 hyperparameter axes. Numeric axes have padding around the observed values. Experiment and trial identifiers are replaced.*
+*Parallel coordinates chart exported from Katib Experiment details.*
 
 ## Run locally
 

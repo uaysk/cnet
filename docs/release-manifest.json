@@ -18,13 +18,13 @@
     },
     {
       "path": "README.ko.md",
-      "bytes": 4540,
-      "sha256": "bf7bacfb7b6c2f3583613ced4bc7b455a6c8f45de3fef37977e2a4fa5a7a530c"
+      "bytes": 4330,
+      "sha256": "c323cac0238148a1ee248d888f6197a6a37995bd198e4acede093b574ab91a8d"
     },
     {
       "path": "README.md",
-      "bytes": 5293,
-      "sha256": "0b554a4629b16af5da73fa75dca79510051c2204fe5e39768d15b33efe56a697"
+      "bytes": 5097,
+      "sha256": "9275f3dbe27b5c2ba2494a397a0f5cbac03a378fa5e5fa41d386e2eccb2cf0fb"
     },
     {
       "path": "UPSTREAM-LICENSE",
@@ -217,14 +217,14 @@
       "sha256": "be154f47fcb0d578cd94be5e43dfe43ad632cc212a6bee28475255356fbab8bd"
     },
     {
-      "path": "docs/images/katib-experiment-details-full.png",
-      "bytes": 1126174,
-      "sha256": "33d464da0d15dfd701b058e5490c97a4ae531a9a9344927299c058683e706c7f"
+      "path": "docs/images/katib-experiment-details.svg",
+      "bytes": 43940,
+      "sha256": "f93684c48b73568f8799abb34243a5e5e70063f53afcf67e3600820774584332"
     },
     {
       "path": "docs/licenses.md",
-      "bytes": 2343,
-      "sha256": "29c7b065e5b7bf9ee4902c63d0451a5ac55a451414cc358a28d4f0f95e701d09"
+      "bytes": 2342,
+      "sha256": "492b32df97972a5d8669d7d04e3a066f7d89b9d39d17108346b2c123ab400b66"
     },
     {
       "path": "docs/release.md",
@@ -238,8 +238,8 @@
     },
     {
       "path": "docs/verification.md",
-      "bytes": 1520,
-      "sha256": "9f6f83028abe8276b0e392220186eb87ebc629fd6d40f56f40976611aeceaeff"
+      "bytes": 1430,
+      "sha256": "ac89d0dd3d1ea9f98547ea3cd2a0a895a21ad4ac9365ca1f3437e79f9fdccd70"
     },
     {
       "path": "examples/__init__.py",
