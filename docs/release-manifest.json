@@ -18,13 +18,13 @@
     },
     {
       "path": "README.ko.md",
-      "bytes": 4330,
-      "sha256": "c323cac0238148a1ee248d888f6197a6a37995bd198e4acede093b574ab91a8d"
+      "bytes": 5576,
+      "sha256": "c31c726953deba424afd38cf76b8f457c11f41edeeae4c14db84c37baac71e8a"
     },
     {
       "path": "README.md",
-      "bytes": 5097,
-      "sha256": "9275f3dbe27b5c2ba2494a397a0f5cbac03a378fa5e5fa41d386e2eccb2cf0fb"
+      "bytes": 6107,
+      "sha256": "38b1f9123dc41ab132031013dc24211f7b8377986666203dd1df56741a103b16"
     },
     {
       "path": "UPSTREAM-LICENSE",
@@ -215,6 +215,16 @@
       "path": "docs/images/cnet-key-findings-model-ko.png",
       "bytes": 262383,
       "sha256": "be154f47fcb0d578cd94be5e43dfe43ad632cc212a6bee28475255356fbab8bd"
+    },
+    {
+      "path": "docs/images/cnet-mlops-lifecycle-en.png",
+      "bytes": 292289,
+      "sha256": "9af95cd7785c68c832274408c980f7e51cb6e175b5ef41fe9df6f9babd65101d"
+    },
+    {
+      "path": "docs/images/cnet-mlops-lifecycle-ko.png",
+      "bytes": 263038,
+      "sha256": "89685232c7c935b720801ef4e7b7a214466131c70640eba26e4e136e6312d7e9"
     },
     {
       "path": "docs/images/katib-experiment-details.svg",

@@ -16,6 +16,16 @@ The common development benchmark covered 70 entities, 13 targets, 690 forecast o
 
 [![CNET and 13 non-ML methods compared across 12 error metrics, with row winners and the gap to the best non-ML method](docs/images/cnet-forecast-error-matrix-en.png)](docs/images/cnet-forecast-error-matrix-en.png)
 
+## MLOps
+
+Prometheus and Netdata feed time-aligned observations into the active KServe release. The dashboard pairs forecasts with actuals and tracks serving status, error, and data quality.
+
+[![CNET MLOps lifecycle from telemetry collection to KServe inference and monitoring, with Kubeflow candidate training, protected evaluation, and Registry](docs/images/cnet-mlops-lifecycle-en.png)](docs/images/cnet-mlops-lifecycle-en.png)
+
+Kubeflow Pipelines freezes mature data in chronological splits, refits a candidate, and evaluates it against a fixed reference and causal non-ML baselines on matching samples. Model Registry stores the candidate version, artifact digest, and hold decision. The active release continues serving during candidate review, and an insufficient training snapshot yields a no-op.
+
+The public examples provide a synthetic prepare–train–review pipeline and a KServe deployment manifest. [Kubeflow pipeline](examples/kubeflow_pipeline.py) · [KServe example](deployment/kserve.yaml)
+
 ## Project evidence
 
 [![Actual CNET dashboard forecast charts with observed values and Q50–Q90 bands](docs/images/cnet-forecast-best-en.png)](docs/images/cnet-forecast-best-en.png)

@@ -16,6 +16,16 @@ CNET은 상태를 유지하는 Mamba-3의 세 분기에 TSMixer와 전문가 모
 
 [![CNET과 비 ML 방법 13종의 지표별 오차, 최우수 방식, CNET의 상대·절대 오차 차이](docs/images/cnet-forecast-error-matrix-ko.png)](docs/images/cnet-forecast-error-matrix-ko.png)
 
+## MLOps
+
+Prometheus와 Netdata에서 수집한 관측을 시간순으로 정렬해 KServe의 운영 모델에 전달합니다. 대시보드는 예측과 실측을 짝지어 오차를 계산하고 서빙 상태와 데이터 품질을 추적합니다.
+
+[![CNET의 관측 수집·KServe 예측·모니터링과 Kubeflow 후보 학습·보호 평가·Registry 등록을 잇는 MLOps 라이프사이클](docs/images/cnet-mlops-lifecycle-ko.png)](docs/images/cnet-mlops-lifecycle-ko.png)
+
+Kubeflow Pipelines는 가용 조건을 충족한 실측을 시간순으로 분리해 학습 스냅샷을 만들고 후보 모델을 학습합니다. 보호 평가에서는 고정 참조 모델 및 예측 시점까지 공개된 관측을 사용하는 비 ML 방식과 같은 표본으로 비교합니다. Model Registry에 후보 버전, 모델 파일 해시, 승격 보류 판정을 기록합니다. 후보 검토 중에는 운영 모델이 계속 서빙하며 학습 데이터가 부족하면 실행은 no-op으로 끝납니다.
+
+공개 예제에는 합성 데이터 준비·학습·검토 파이프라인과 KServe 배포 매니페스트가 포함됩니다. [Kubeflow 파이프라인](examples/kubeflow_pipeline.py) · [KServe 예제](deployment/kserve.yaml)
+
 ## 작업과 결과 화면
 
 [![실측 및 Q50–Q90 밴드를 표시한 실제 CNET 예측 차트](docs/images/cnet-forecast-best-ko.png)](docs/images/cnet-forecast-best-ko.png)
