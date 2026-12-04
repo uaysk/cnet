@@ -6,160 +6,158 @@
   <meta name="color-scheme" content="dark">
   <title>CNET Key Findings</title>
   <style>
-    :root { color-scheme:dark; --paper:#111113; --card:#1a1b1e; --inset:#222327;
-      --text:#f7f7f8; --muted:#b5b6be; --teal:#82e2ca; --purple:#c7b6ff; --amber:#f5cd8e;
-      font-family:Pretendard,system-ui,-apple-system,BlinkMacSystemFont,sans-serif; }
-    * { box-sizing:border-box }
-    body { margin:0; background:var(--paper); color:var(--text); }
-    main { width:min(100%,1380px); margin:auto; padding:38px 44px 37px; }
-    header { display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:25px; }
-    h1,h2,p { margin:0; }
-    h1 { font-size:66px; line-height:1.03; letter-spacing:-.055em; margin-bottom:11px; }
-    h2 { font-size:25px; line-height:1.12; letter-spacing:-.025em; margin-bottom:9px; }
-    p { color:var(--muted); font-size:17px; line-height:1.5; }
-    .scope { max-width:270px;text-align:right;font-weight:600;color:var(--teal); }
-    .grid { display:grid; grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr); gap:16px; }
-    section { border-radius:20px; background:var(--card); padding:25px 28px; }
-    .kernel { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:9px; margin:20px 0 17px; }
-    .kernel span { position:relative; display:grid; place-items:center; min-height:53px; padding:7px 9px;
-      border-radius:9px; background:#223831; color:#bef0e1; font-size:15px; font-weight:720; text-align:center; }
-    .kernel span:not(:last-child)::after { content:'→'; position:absolute; z-index:1; right:-11px; color:var(--teal); }
-    .latencies { display:grid; gap:11px; }
-    .latency { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:15px; align-items:baseline; }
-    .latency .name { font-size:16px; font-weight:660; }
-    .latency .value { font-variant-numeric:tabular-nums; font-size:20px; font-weight:720; white-space:nowrap; }
-    .latency .value b { color:var(--teal); }
-    .track { margin-top:6px; grid-column:1/-1; height:7px; overflow:hidden; background:#3c3d42; border-radius:15px; }
-    .track span { display:block; height:100%; background:var(--teal); border-radius:15px; }
-    .graph { display:flex; flex-direction:column; }
-    .graph .latencies { margin-top:auto; padding-top:19px; }
-    .slots { display:flex; align-items:center; gap:19px; padding:14px 14px 14px 18px; background:var(--inset);
-      border-radius:12px; margin-top:19px; min-height:79px; }
-    .slot-stack { display:grid; grid-template-columns:repeat(3,14px); gap:4px; flex:none; }
-    .slot-stack i { width:14px; height:13px; border-radius:3px; background:#53796f; }
-    .slot-stack i:nth-child(3n+2) { background:var(--teal); }
-    .slots b { font-size:17px; line-height:1.23; }
-    .slots small { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
-    .clock { margin:18px 0 5px; display:grid; grid-template-columns:repeat(4,1fr); position:relative; }
-    .clock::before { content:''; position:absolute; height:3px; top:14px; left:10px; right:20%; background:#44454c; }
-    .clock div { min-width:0; position:relative; padding-right:7px; }
-    .clock i { display:block; width:15px; height:15px; border-radius:100%; margin:8px 0 8px; background:#a5a6af; }
-    .clock div:nth-child(2) i,.clock div:nth-child(3) i { background:var(--purple); }
-    .clock div:last-child i { background:var(--teal); }
-    .clock b { font-size:16px; display:block; }
-    .clock small { font-size:13px; color:var(--muted); display:block; margin-top:3px; line-height:1.3; }
-    .numbers { display:grid; grid-template-columns:repeat(3,1fr); gap:11px; margin:19px 0 12px; }
-    .numbers div { display:grid; gap:4px; align-content:start; }
-    .numbers b { font-size:clamp(28px,3vw,46px); line-height:1; letter-spacing:-.045em; }
-    .numbers small { font-size:14px; color:var(--muted); }
-    .accuracy { background:var(--inset); border-radius:12px; padding:13px 14px; margin-top:15px; }
-    .accuracy-heading { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px; }
-    .accuracy-heading b { font-weight:720; font-size:15px; }
-    .accuracy-heading strong { color:var(--teal); font-size:15px; }
-    .accuracy-values { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:10px; }
-    .accuracy-values span { display:grid; gap:3px; }
-    .accuracy-values small { font-size:13px; color:var(--muted); }
-    .accuracy-values b { font-size:22px; font-variant-numeric:tabular-nums; line-height:1.1; color:var(--teal); }
-    .accuracy-values .baseline b { color:var(--purple); }
-    .caution { color:var(--amber); font-size:15px; margin-top:13px; }
-    footer { color:var(--muted); font-size:13px; margin-top:19px; line-height:1.4; }
-    @media (max-width:850px){ main{padding:26px 19px} header{display:block} .scope{text-align:left;margin-top:10px}
-      .grid{grid-template-columns:1fr} h1{font-size:48px} section{padding:22px 20px} }
+    :root {color-scheme:dark;--page:#111113;--card:#1b1c20;--inset:#24262b;--text:#f5f6f8;
+      --muted:#b4b7c2;--teal:#93e8d0;--violet:#cfbfff;--amber:#f0c991;--line:#535761;
+      font-family:Pretendard,system-ui,-apple-system,BlinkMacSystemFont,sans-serif}
+    * {box-sizing:border-box}
+    body {margin:0;color:var(--text);background:var(--page)}
+    main {width:min(100%,1380px);margin:auto;padding:36px 42px 31px}
+    header {display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:22px}
+    h1,h2,h3,p {margin:0}
+    h1 {font-size:62px;line-height:1.02;letter-spacing:-.05em;margin-bottom:9px}
+    h2 {font-size:27px;line-height:1.1;letter-spacing:-.03em;margin-bottom:12px}
+    p {font-size:16px;color:var(--muted);line-height:1.43}
+    .headline-note {color:var(--teal);max-width:310px;text-align:right;font-weight:660}
+    .core {display:grid;grid-template-columns:minmax(0,1.37fr) minmax(0,1fr);gap:16px}
+    .panel {background:var(--card);border-radius:19px;padding:23px 25px}
+    .features,.output {display:grid;grid-template-columns:1fr 1fr;gap:17px;align-items:stretch}
+    .feature,.outcome {display:flex;min-height:62px;flex-direction:column;justify-content:center;gap:4px;padding:10px 13px;position:relative;
+      border-radius:11px;background:var(--inset)}
+    .feature:first-child::after,.outcome:first-child::after {content:'→';position:absolute;right:-15px;top:calc(50% - 9px);color:#b6bcc8}
+    .feature b,.outcome b {font-size:15px;line-height:1.2}
+    .feature small,.outcome small {color:var(--muted);font-size:13px;line-height:1.3}
+    .connector {height:22px;position:relative;margin:0 15%}
+    .connector::before {content:'';position:absolute;left:50%;top:0;width:1px;height:50%;background:var(--line)}
+    .connector::after {content:'';position:absolute;top:50%;left:0;right:0;height:50%;border:solid var(--line);
+      border-width:1px 1px 0;border-radius:5px 5px 0 0}
+    .connector i {position:absolute;top:50%;left:50%;width:1px;height:50%;background:var(--line)}
+    .connector.merge {transform:rotate(180deg)}
+    .branches {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+    .branch {display:flex;flex-direction:column;gap:6px;padding:12px 11px;background:#272538;border-radius:11px}
+    .branch.mamba {background:#213832}
+    .branch.experts {background:#282d37}
+    .branch b {color:var(--violet);font-size:16px;font-weight:780;line-height:1.2}
+    .branch.mamba b {color:var(--teal)}
+    .branch.experts b {color:#c3d4ed}
+    .branch small {font-size:12.5px;color:#d1d2dd;line-height:1.32}
+    .branch ul {margin:1px 0 0;padding:0;display:grid;gap:4px;list-style:none}
+    .branch li {font-size:12.5px;padding:4px 6px;background:rgba(0,0,0,.20);border-radius:5px;line-height:1.22}
+    .output .outcome:last-child {background:#213831}
+    .output .outcome:last-child b {color:var(--teal)}
+    .flow-note {margin-top:10px;font-size:13px}
+    .result-head {display:grid;grid-template-columns:auto 1fr;align-items:center;gap:16px;padding:11px 13px;
+      background:#21352f;border-radius:12px;margin:0 0 13px}
+    .result-head strong {font-size:40px;letter-spacing:-.045em;line-height:1;color:var(--teal);white-space:nowrap}
+    .result-head p {font-size:14px;color:#c5e6dc}
+    .metric {display:grid;grid-template-columns:1fr auto;gap:6px 10px;padding:9px 0;margin-top:4px}
+    .metric h3 {font-size:15px;line-height:1.2}
+    .metric strong {color:var(--teal);font-size:14px;white-space:nowrap}
+    .values {display:grid;grid-column:1/-1;grid-template-columns:1fr 1fr;gap:10px}
+    .values div {padding:7px 9px;border-radius:8px;background:var(--inset)}
+    .values small {display:block;font-size:12px;color:var(--muted);line-height:1.25;margin-bottom:5px}
+    .values b {color:var(--teal);font-size:21px;line-height:1.1;font-variant-numeric:tabular-nums}
+    .values div:last-child b {color:var(--violet)}
+    .limitation {font-size:13px;line-height:1.4;color:var(--amber);margin-top:7px}
+    .scope {display:grid;grid-template-columns:1.25fr repeat(4,minmax(0,1fr));align-items:center;gap:10px;margin-top:16px;
+      background:var(--card);padding:14px 20px;border-radius:14px}
+    .scope h2 {font-size:16px;line-height:1.2;letter-spacing:-.015em;margin:0}
+    .scope div {display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px}
+    .scope b {font-size:22px;line-height:1;letter-spacing:-.03em}
+    .scope small {font-size:13px;color:var(--muted)}
+    footer {display:flex;justify-content:space-between;flex-wrap:wrap;column-gap:20px;row-gap:5px;
+      padding:0 4px;margin-top:15px;color:var(--muted);font-size:13px;line-height:1.4}
+    footer strong {color:#dee0e7;font-weight:670}
+    @media (max-width:900px){main{padding:24px 18px}header{display:block}.headline-note{text-align:left;margin-top:8px}
+      .core{grid-template-columns:1fr}.panel{padding:20px 16px}h1{font-size:46px}}
+    @media (max-width:500px){.branches,.features,.output,.scope{grid-template-columns:1fr 1fr}.connector{display:none}
+      .branches,.output{margin-top:8px}.result-head{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
 <main>
   <header>
-    <div><h1 data-copy="heading">Key Findings</h1><p data-copy="subtitle">CNET · Stateful network and resource forecasts</p></div>
-    <p class="scope" data-copy="scope">Tesla P40 · Pascal SM61 · FP32</p>
+    <div><h1 data-copy="heading">Key Findings</h1><p data-copy="subtitle">CNET · Stateful forecasts for network traffic, resource use, and drops</p></div>
+    <p class="headline-note" data-copy="horizons">5- and 15-minute forecasts</p>
   </header>
-  <div class="grid">
-    <section>
-      <h2 data-copy="fusionTitle">One Triton kernel for the recurrent step</h2>
-      <p data-copy="fusionBody">RMS normalization, rotation, state update, and readout with gating run together after input projection.</p>
-      <div class="kernel" aria-hidden="true">
-        <span>RMSNorm</span><span data-copy="rotate">Rotation</span><span data-copy="update">State update</span><span data-copy="readout">Gated readout</span>
+  <div class="core">
+    <section class="panel">
+      <h2 data-copy="architecture">A stateful model with target-specific experts</h2>
+      <div class="features">
+        <div class="feature"><b>Prometheus · Netdata</b><small data-copy="telemetry">Traffic, resources, and Cilium drops</small></div>
+        <div class="feature"><b data-copy="input">Multirate inputs</b><small data-copy="features">Minute alignment and observation availability masks</small></div>
       </div>
-      <div class="latencies">
-        <div class="latency"><span class="name" data-copy="eager">Eager single step</span>
-          <span class="value">2.05 → <b>0.384 ms</b></span><div class="track" aria-hidden="true"><span style="width:18.73%"></span></div></div>
-        <div class="latency"><span class="name" data-copy="inside">Single step inside CUDA Graph</span>
-          <span class="value">0.253 → <b>0.109 ms</b></span><div class="track" aria-hidden="true"><span style="width:43.08%"></span></div></div>
+      <div class="connector" aria-hidden="true"><i></i></div>
+      <div class="branches">
+        <section class="branch mamba">
+          <b>Mamba-3</b><small data-copy="recurrent">Recurrent state carries across forecasts</small>
+          <ul><li data-copy="primary">Primary</li><li data-copy="alarm">Alarm</li><li data-copy="recent">Recent context</li></ul>
+        </section>
+        <section class="branch">
+          <b>TSMixer</b><small data-copy="mixer">Learns patterns within the input window</small>
+          <ul><li data-copy="window">Temporal mixing</li></ul>
+        </section>
+        <section class="branch experts">
+          <b data-copy="experts">Specialized experts</b><small data-copy="expertHelp">Domain-specific predictions</small>
+          <ul><li data-copy="physical">Physical traffic</li><li data-copy="drops">Cilium drops</li><li data-copy="storage">Storage</li><li data-copy="local">CPU and workloads</li></ul>
+        </section>
       </div>
+      <div class="connector merge" aria-hidden="true"><i></i></div>
+      <div class="output">
+        <div class="outcome"><b data-copy="routing">Route and combine by target</b><small data-copy="combine">Combine outputs from the parallel paths</small></div>
+        <div class="outcome"><b data-copy="quantiles">Q50 and calibrated Q90</b><small data-copy="targetTime">Forecasts at the target-window end</small></div>
+      </div>
+      <p class="flow-note" data-copy="validity">Scoring pairs each forecast with the observation for the same target window.</p>
     </section>
-    <section class="graph">
-      <h2 data-copy="graphTitle">CUDA Graph for the full resident request</h2>
-      <p data-copy="graphBody">Resident slots keep recurrent state on the GPU between requests.</p>
-      <div class="slots">
-        <div class="slot-stack" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div><b data-copy="slotTitle">Resident GPU slots</b><small data-copy="slotBody">State reads and updates stay in the captured graph</small></div>
+    <section class="panel">
+      <h2 data-copy="accuracy">Forecast performance</h2>
+      <div class="result-head"><strong>11 / 12</strong><p data-copy="metricCount">Metrics where CNET recorded the lowest error against the 13 non-ML methods shown.</p></div>
+      <div class="metric">
+        <h3 data-copy="nodeMetric">Node traffic nMAE</h3><strong data-copy="nodeGain">18.87% lower</strong>
+        <div class="values"><div><small>CNET ML</small><b>0.24623</b></div><div><small data-copy="best">Best non-ML · Historical residual selection</small><b>0.30350</b></div></div>
       </div>
-      <div class="latencies">
-        <div class="latency"><span class="name" data-copy="request">CNET request median</span>
-          <span class="value">2.72 → <b>0.840 ms</b></span><div class="track" aria-hidden="true"><span style="width:30.88%"></span></div></div>
+      <div class="metric">
+        <h3 data-copy="workMetric">Workload traffic nMAE</h3><strong data-copy="workGain">2.23% lower</strong>
+        <div class="values"><div><small>CNET ML</small><b>0.07194</b></div><div><small data-copy="best">Best non-ML · Historical residual selection</small><b>0.07357</b></div></div>
       </div>
-    </section>
-    <section>
-      <h2 data-copy="clockTitle">Compare by target window end</h2>
-      <p data-copy="clockBody">The dashboard places forecasts at the time they predict and scores them once matching observations arrive.</p>
-      <div class="clock" role="img" data-label="clockLabel" aria-label="Forecast origin, five- and fifteen-minute targets, then available observations">
-        <div><i></i><b data-copy="issue">Issue</b><small data-copy="origin">Origin</small></div>
-        <div><i></i><b data-copy="five">+5 min</b><small data-copy="target">Target ends</small></div>
-        <div><i></i><b data-copy="fifteen">+15 min</b><small data-copy="target">Target ends</small></div>
-        <div><i></i><b data-copy="available">Available</b><small data-copy="actual">Observed values</small></div>
-      </div>
-    </section>
-    <section>
-      <h2 data-copy="benchmark">Common development benchmark</h2>
-      <div class="numbers">
-        <div><b>690</b><small data-copy="origins">Forecast origins</small></div>
-        <div><b>13</b><small data-copy="targets">Forecast targets</small></div>
-        <div><b>388,671</b><small data-copy="cells">Valid evaluation cells</small></div>
-      </div>
-      <p data-copy="metrics">CNET had the lowest error on 11 of 12 metrics against the 13 non-ML methods shown.</p>
-      <div class="accuracy">
-        <div class="accuracy-heading"><b data-copy="accuracyMetric">Workload traffic nMAE</b><strong data-copy="accuracyGain">2.23% lower error</strong></div>
-        <div class="accuracy-values">
-          <span><small>CNET ML</small><b>0.07194</b></span>
-          <span class="baseline"><small data-copy="accuracyBaseline">Best non-ML · Historical residual selection</small><b>0.07357</b></span>
-        </div>
-      </div>
-      <p class="caution" data-copy="independent">Independent evaluation pending.</p>
+      <p class="limitation" data-copy="limit">Agent CPU normalized Q90 exceedance was lower with 24-hour seasonal naive. Independent evaluation is pending.</p>
     </section>
   </div>
-  <footer data-copy="footer">Historical P40 measurements with prepared inputs. Each bar compares its own before/after measurements.</footer>
+  <section class="scope">
+    <h2 data-copy="scope">Common development benchmark</h2>
+    <div><b>690</b><small data-copy="origins">forecast origins</small></div>
+    <div><b>70</b><small data-copy="entities">entities</small></div>
+    <div><b>13</b><small data-copy="targets">targets</small></div>
+    <div><b>388,671</b><small data-copy="cells">valid evaluation cells</small></div>
+  </section>
+  <footer>
+    <strong data-copy="runtime">Historical P40 latency</strong>
+    <span data-copy="triton">Triton fused eager step · 2.05 → 0.384 ms</span>
+    <span data-copy="graph">CUDA Graph resident request · 2.72 → 0.840 ms</span>
+  </footer>
 </main>
 <script>
   const korean = {
-    heading:"주요 시사점",subtitle:"CNET · 상태를 이어 쓰는 네트워크·자원 예측",
-    fusionTitle:"재귀 스텝을 Triton 커널 하나로 융합",
-    fusionBody:"입력 투영 후 RMS 정규화, 회전, 상태 갱신, 게이트를 적용한 상태 읽기를 한 커널에서 처리합니다.",
-    rotate:"회전",update:"상태 갱신",readout:"게이트·상태 읽기",
-    eager:"Eager 단일 스텝",inside:"CUDA Graph 안의 단일 스텝",
-    graphTitle:"CUDA Graph로 GPU 상주 요청 가속",
-    graphBody:"상주 슬롯이 요청 사이의 재귀 상태를 GPU에 보관합니다.",
-    slotTitle:"GPU 상주 슬롯",slotBody:"캡처된 그래프에서 상태를 읽고 갱신",
-    request:"CNET 요청 중앙값",clockTitle:"타깃 구간 종료 시각으로 비교",
-    clockBody:"대시보드는 예측값을 타깃 시각에 놓고, 대응하는 실측이 들어오면 오차를 계산합니다.",
-    clockLabel:"발행 원점, 5분과 15분 타깃, 이후 도착하는 실제값",
-    issue:"예측 발행",origin:"원점",five:"+5분",fifteen:"+15분",target:"타깃 종료",available:"실측 가용",actual:"실제값 도착",
-    benchmark:"공통 개발 평가",origins:"예측 원점",targets:"예측 타깃",cells:"유효 평가 셀",
-    metrics:"표시된 비 ML 13종과 비교했을 때 12개 중 11개 지표에서 CNET의 오차가 가장 낮았습니다.",
-    accuracyMetric:"워크로드 트래픽 nMAE",accuracyGain:"오차 2.23% 감소",
-    accuracyBaseline:"최우수 비 ML · 과거 잔차 선택",
-    independent:"독립 평가 미확정.",
-    footer:"사전에 준비한 입력으로 측정한 기존 P40 결과입니다. 각 막대는 해당 항목의 변경 전후 측정값을 비교합니다."
+    heading:"주요 시사점",subtitle:"CNET · 상태를 이어 쓰는 네트워크 트래픽·리소스·드롭 예측",horizons:"5분·15분 후 예측",
+    architecture:"상태를 이어 쓰는 모델과 타깃별 전문가",telemetry:"트래픽·리소스·Cilium 드롭",
+    input:"다중 시간 해상도의 입력",features:"분 단위 정렬과 관측 가용성 마스크",
+    recurrent:"예측 사이에서 재귀 상태를 유지",primary:"주 예측",alarm:"경보",recent:"최근 문맥",
+    mixer:"입력 구간 안의 패턴 학습",window:"시간축 혼합",
+    experts:"전문가 모델",expertHelp:"분야별 예측값 생성",physical:"물리 트래픽",drops:"Cilium 드롭",
+    storage:"스토리지",local:"CPU·워크로드",routing:"타깃별 경로 선택과 결합",combine:"병렬 경로의 출력 통합",
+    quantiles:"Q50과 보정 Q90",targetTime:"타깃 구간 종료 시각의 예측",validity:"같은 타깃 구간의 예측과 실측을 짝지어 채점합니다.",
+    accuracy:"예측 성능",metricCount:"표시된 비 ML 방법 13종과 비교해 CNET이 최저 오차를 기록한 지표 수입니다.",
+    nodeMetric:"노드 트래픽 nMAE",nodeGain:"오차 18.87% 감소",
+    workMetric:"워크로드 트래픽 nMAE",workGain:"오차 2.23% 감소",best:"최우수 비 ML · 과거 잔차 선택",
+    limit:"에이전트 CPU Q90 정규화 초과량은 24시간 계절 나이브가 더 낮았습니다. 독립 평가는 미확정입니다.",
+    scope:"공통 개발 평가",origins:"예측 원점",entities:"개체",targets:"예측 타깃",cells:"유효 평가 셀",
+    runtime:"기존 P40 지연 측정",triton:"Triton 융합 eager 스텝 · 2.05 → 0.384 ms",
+    graph:"CUDA Graph 상주 요청 · 2.72 → 0.840 ms"
   }
   if (new URLSearchParams(location.search).get("lang") === "ko") {
     document.documentElement.lang = "ko"
     document.title = "CNET 주요 시사점"
-    for (const element of document.querySelectorAll("[data-copy]")) {
-      const text = korean[element.dataset.copy]
-      if (text) element.textContent = text
-    }
-    for (const element of document.querySelectorAll("[data-label]")) {
-      element.setAttribute("aria-label", korean[element.dataset.label])
-    }
+    for (const element of document.querySelectorAll("[data-copy]"))
+      element.textContent = korean[element.dataset.copy]
   }
 </script>
 </body>

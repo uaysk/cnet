@@ -6,9 +6,9 @@ CNET은 Mamba-3 상태를 이어 쓰며 네트워크 트래픽, 리소스 사용
 
 ## 주요 시사점
 
-[![P40 지연 개선, 예측·실측 타임라인, 공통 개발 평가의 워크로드 트래픽 정확도](docs/images/cnet-key-findings-accuracy-ko.png)](docs/images/cnet-key-findings-accuracy-ko.png)
+[![Mamba-3, TSMixer, 전문가 모델의 병렬 구조와 노드·워크로드 트래픽 예측 오차](docs/images/cnet-key-findings-model-ko.png)](docs/images/cnet-key-findings-model-ko.png)
 
-기존 P40 비교에서 Triton 커널 융합은 eager 단일 스텝을 **2.05ms에서 0.384ms**, CUDA Graph 내부 단일 스텝을 **0.253ms에서 0.109ms**로 줄였습니다. CUDA Graph를 적용한 GPU 상주 CNET 요청의 중앙값은 **2.72ms에서 0.840ms**로 줄었습니다. [측정 상세](docs/experiments.md#runtime-checks)
+CNET은 상태를 유지하는 Mamba-3의 세 분기에 TSMixer와 전문가 모델을 결합해 타깃별 Q50과 보정 Q90을 예측합니다. 공통 개발 평가에서 표시된 비 ML 방법 13종과 비교했을 때 CNET은 12개 중 11개 지표에서 최저 오차를 기록했습니다. [모델 구조](docs/design.md) · [평가와 런타임 측정](docs/experiments.md)
 
 ## 공통 개발 평가의 예측 오차
 

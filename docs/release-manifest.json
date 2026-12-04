@@ -18,13 +18,13 @@
     },
     {
       "path": "README.ko.md",
-      "bytes": 4508,
-      "sha256": "6f26b8e892f3a8e960104ad05015270ff4e2c3be57c17f252110bc0a9223f056"
+      "bytes": 4540,
+      "sha256": "bf7bacfb7b6c2f3583613ced4bc7b455a6c8f45de3fef37977e2a4fa5a7a530c"
     },
     {
       "path": "README.md",
-      "bytes": 5241,
-      "sha256": "92b8e742d987d346ebfd52686d16eabd5a4f9b8609ddb852cb4a30c749ef0410"
+      "bytes": 5293,
+      "sha256": "0b554a4629b16af5da73fa75dca79510051c2204fe5e39768d15b33efe56a697"
     },
     {
       "path": "UPSTREAM-LICENSE",
@@ -153,8 +153,8 @@
     },
     {
       "path": "docs/findings.html",
-      "bytes": 11508,
-      "sha256": "f0ac6ba77c481694ab64c8d0e74832c7c8837176331dea1bed122f0e31d560e5"
+      "bytes": 11505,
+      "sha256": "f986a155604e6bb9ba36f660838491ac180e7bade4713cef646b6c1d900511ec"
     },
     {
       "path": "docs/images/cnet-accuracy-6h-en.png",
@@ -207,14 +207,14 @@
       "sha256": "c436705b7a6ad88b6e5e89a23d74235fa44de96712438f9578ccf9cb24645ec6"
     },
     {
-      "path": "docs/images/cnet-key-findings-accuracy-en.png",
-      "bytes": 340699,
-      "sha256": "2bea30a508c7f9963008d28aab2c0fb4bb31da19b340b4a1c45ff242f2283f75"
+      "path": "docs/images/cnet-key-findings-model-en.png",
+      "bytes": 342071,
+      "sha256": "3c34738a68fbaf8e5a57d216ffc09d4faed8aa4f6b38661943f90826a0ef1095"
     },
     {
-      "path": "docs/images/cnet-key-findings-accuracy-ko.png",
-      "bytes": 294813,
-      "sha256": "fd51852b6046283b4f13595e1285caba6ab4c081a0b4cbae80e5cc76f0f1ce09"
+      "path": "docs/images/cnet-key-findings-model-ko.png",
+      "bytes": 262383,
+      "sha256": "be154f47fcb0d578cd94be5e43dfe43ad632cc212a6bee28475255356fbab8bd"
     },
     {
       "path": "docs/images/katib-experiment-details-full.png",

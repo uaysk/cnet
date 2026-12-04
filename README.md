@@ -6,9 +6,9 @@ CNET applies stateful Mamba-3 to network, resource, and Cilium drop telemetry. I
 
 ## Key findings
 
-[![P40 latency, forecast timing and workload traffic accuracy on the common development benchmark](docs/images/cnet-key-findings-accuracy-en.png)](docs/images/cnet-key-findings-accuracy-en.png)
+[![CNET model diagram with parallel Mamba-3, TSMixer and expert paths, plus node and workload forecast errors](docs/images/cnet-key-findings-model-en.png)](docs/images/cnet-key-findings-model-en.png)
 
-Historical P40 measurements. Triton fusion reduced a single eager step from **2.05 ms to 0.384 ms** and a step inside CUDA Graph from **0.253 ms to 0.109 ms**. CUDA Graph reduced the median resident CNET request from **2.72 ms to 0.840 ms**. [Benchmark details](docs/experiments.md#runtime-checks)
+CNET combines three stateful Mamba-3 branches, TSMixer, and specialized experts to produce Q50 and calibrated Q90 for each target. On the common development benchmark, CNET had the lowest error on 11 of 12 metrics against the 13 non-ML methods shown. [Model design](docs/design.md) · [Evaluation and runtime measurements](docs/experiments.md)
 
 ## Forecast errors on the common development benchmark
 
