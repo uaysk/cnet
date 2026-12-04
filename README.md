@@ -33,9 +33,9 @@ The selected CNET model and 19 non-ML methods were evaluated on the same develop
 
 *Live CNET forecasts for 5-minute transmit and receive bandwidth. The observed line appears alongside calibrated Q90 and the Q50–Q90 band wherever measurements have arrived.*
 
-[![CNET forecast-accuracy heatmap and common-sample model comparison](docs/images/cnet-accuracy.png)](docs/images/cnet-accuracy.png)
+[![CNET forecast-accuracy heatmap and common-sample model comparison](docs/images/cnet-accuracy-6h.png)](docs/images/cnet-accuracy-6h.png)
 
-*The accuracy view groups errors by target and compares the ML model and named non-ML baselines on common samples.*
+*The accuracy view shows six hours, from Dec 3 at 19:30 to Dec 4 at 01:30 KST. All 96 heatmap cells contain matched forecasts and observations. The model comparison uses common samples.*
 
 [![Cilium control tab with resource requests and network rate recommendations](docs/images/cnet-cilium-control.png)](docs/images/cnet-cilium-control.png)
 
@@ -45,9 +45,9 @@ The selected CNET model and 19 non-ML methods were evaluated on the same develop
 
 *Actual CNET dashboard graph showing telemetry ingestion, parallel recurrent and expert paths, calibration, and final output.*
 
-[![Katib Experiment details with all 16 trial traces and all hyperparameter axes](docs/images/katib-experiment-details.png)](docs/images/katib-experiment-details.png)
+[![Katib Experiment details with all 16 trial traces and all hyperparameter axes](docs/images/katib-experiment-details-full.png)](docs/images/katib-experiment-details-full.png)
 
-*The official Katib UI shows all 16 completed trials, all 11 hyperparameter axes, and the objective. Numeric axes have padding around the observed values. Experiment and trial identifiers are replaced.*
+*The official Katib UI shows all 16 completed trial traces across Objective and the 11 hyperparameter axes. Numeric axes have padding around the observed values. Experiment and trial identifiers are replaced.*
 
 ## Run locally
 

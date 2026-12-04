@@ -18,13 +18,13 @@
     },
     {
       "path": "README.ko.md",
-      "bytes": 5332,
-      "sha256": "94bee5b67dbcbb95f3bafe283df4757f1cc2cda5c63dde10fee27d29aa50dd1d"
+      "bytes": 5457,
+      "sha256": "dd623b4bc1087659de3b4c14d00895255600505d292396cc3c68935638d4777f"
     },
     {
       "path": "README.md",
-      "bytes": 6141,
-      "sha256": "61fde54c27e44088a18d4c6c8da82a55d806e1c32b76c79305914862db8a7fb7"
+      "bytes": 6235,
+      "sha256": "688ec7884e7229624282011dd2642950808e4a74f4bdfc7f4cd04e92a5d2c0c8"
     },
     {
       "path": "UPSTREAM-LICENSE",
@@ -152,9 +152,9 @@
       "sha256": "5fc41d55872c04337edcfd37f467972c77fff05c450a8cbc9c713b4d2afc56bf"
     },
     {
-      "path": "docs/images/cnet-accuracy.png",
-      "bytes": 433819,
-      "sha256": "28edd5cab84b44eebf46e2bfc87edfee67e77888e4841de40fd0c0101a7acbdc"
+      "path": "docs/images/cnet-accuracy-6h.png",
+      "bytes": 512882,
+      "sha256": "af63329d82e53c86fc9ffdd2f70a62959df36c4b653a6922f95c06fdcb009e02"
     },
     {
       "path": "docs/images/cnet-cilium-control.png",
@@ -172,9 +172,9 @@
       "sha256": "c436705b7a6ad88b6e5e89a23d74235fa44de96712438f9578ccf9cb24645ec6"
     },
     {
-      "path": "docs/images/katib-experiment-details.png",
-      "bytes": 1102048,
-      "sha256": "1b63a0cb9c6c2c09ec9b37f015f303624b3918aaf85b8915d963e2fa303538c3"
+      "path": "docs/images/katib-experiment-details-full.png",
+      "bytes": 1126174,
+      "sha256": "33d464da0d15dfd701b058e5490c97a4ae531a9a9344927299c058683e706c7f"
     },
     {
       "path": "docs/licenses.md",

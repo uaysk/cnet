@@ -33,9 +33,9 @@ CNET은 Mamba-3 상태를 이어 쓰며 네트워크 트래픽, 리소스 사용
 
 *실시간 예측 탭의 5분 송신·수신 대역폭입니다. 실측이 들어온 구간에는 실제값을 보정 Q90 및 Q50–Q90 밴드와 함께 표시합니다.*
 
-[![CNET 예측 오차 히트맵과 동일 표본 모델 비교](docs/images/cnet-accuracy.png)](docs/images/cnet-accuracy.png)
+[![CNET 예측 오차 히트맵과 동일 표본 모델 비교](docs/images/cnet-accuracy-6h.png)](docs/images/cnet-accuracy-6h.png)
 
-*예측 정확도 화면에서 지표별 오차와 동일 표본의 ML·비 ML 모델별 오차를 확인할 수 있습니다.*
+*12월 3일 19:30부터 4일 01:30까지 6시간(KST)을 표시했습니다. 15분 히트맵의 96칸 모두에 실측과 예측이 짝지어진 표본이 있으며, 모델별 오차는 동일 표본으로 비교합니다.*
 
 [![Cilium 제어 탭의 리소스 요청과 서비스 속도 권장값](docs/images/cnet-cilium-control.png)](docs/images/cnet-cilium-control.png)
 
@@ -45,9 +45,9 @@ CNET은 Mamba-3 상태를 이어 쓰며 네트워크 트래픽, 리소스 사용
 
 *실제 대시보드에서 수집, 병렬 모델·전문가 경로, 결합·보정과 발행을 보여주는 그래프입니다.*
 
-[![하이퍼파라미터 축 전체와 trial 16개를 표시한 Katib 실험 상세 화면](docs/images/katib-experiment-details.png)](docs/images/katib-experiment-details.png)
+[![하이퍼파라미터 축 전체와 trial 16개를 표시한 Katib 실험 상세 화면](docs/images/katib-experiment-details-full.png)](docs/images/katib-experiment-details-full.png)
 
-*실제 Katib UI에 완료된 trial 16개와 하이퍼파라미터 축 11개, 목적값을 모두 표시했습니다. 수치 축에 관측 범위 기준 여백을 뒀으며 실험과 trial 식별자는 치환했습니다.*
+*실제 Katib UI에 완료된 trial 16개를 Objective부터 Traffic current load weight까지 12개 축으로 표시했습니다. 수치 축에 관측 범위 기준 여백을 뒀으며 실험과 trial 식별자는 치환했습니다.*
 
 ## 로컬 재현
 
