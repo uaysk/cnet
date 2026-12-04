@@ -1,12 +1,14 @@
 # CNET · Tesla P40 네트워크·리소스 예측
 
+[English](README.md)
+
 CNET은 Mamba-3 상태를 이어 쓰며 네트워크 트래픽, 리소스 사용량, Cilium 드롭을 예측합니다. Pascal 호환 구현과 합성 데이터로 학습·예측·보정·평가하는 예제를 제공합니다.
 
 ## 주요 시사점
 
-- 기존 P40 비교에서 CUDA Graph를 적용한 FP32 요청의 중앙 지연은 **2.72ms에서 0.840ms**로 줄었습니다.
-- 관측 시각, 실제 가용 시각, 예측 발행 시각을 구분합니다. 차트는 5분·15분 예측을 타깃 구간 종료 시각에 놓고 실제값과 같은 시점에서 비교합니다.
-- 공개 예제는 합성 입력으로 채택 모델의 공통 구조를 학습·검증합니다. 실제 운영 결합 모델을 재구성하려면 비공개 관측과 전문가 모델의 학습 결과물이 필요합니다.
+[![P40에서의 Triton 융합 및 CUDA Graph 지연 비교, 예측·실측 타임라인, 예측 원점 690개 개발 평가](docs/images/cnet-key-findings-ko.png)](docs/images/cnet-key-findings-ko.png)
+
+기존 P40 비교에서 Triton 커널 융합은 eager 단일 스텝을 **2.05ms에서 0.384ms**, CUDA Graph 내부 단일 스텝을 **0.253ms에서 0.109ms**로 줄였습니다. CUDA Graph를 적용한 GPU 상주 CNET 요청의 중앙값은 **2.72ms에서 0.840ms**로 줄었습니다. [측정 상세](docs/experiments.md#runtime-checks)
 
 ## 공통 개발 평가의 예측 오차
 
@@ -29,9 +31,9 @@ CNET은 Mamba-3 상태를 이어 쓰며 네트워크 트래픽, 리소스 사용
 
 ## 작업과 결과 화면
 
-[![실측 및 Q50–Q90 밴드를 표시한 실제 CNET 예측 차트](docs/images/cnet-forecast.png)](docs/images/cnet-forecast.png)
+[![실측 및 Q50–Q90 밴드를 표시한 실제 CNET 예측 차트](docs/images/cnet-forecast-best-ko.png)](docs/images/cnet-forecast-best-ko.png)
 
-*실시간 예측 탭의 5분 송신·수신 대역폭입니다. 실측이 들어온 구간에는 실제값을 보정 Q90 및 Q50–Q90 밴드와 함께 표시합니다.*
+*실시간 예측 탭에서 12월 3일 23:00부터 4일 00:00까지(KST)의 5분 송신·수신 대역폭을 조회했습니다. 실측이 모두 있고 변화가 충분한 워크로드 1시간 후보 252개 중 평균 정규화 MAE가 **13.91%**로 가장 낮았습니다. 두 차트에 보정 Q90, 실측, Q50–Q90 밴드를 표시합니다.*
 
 [![CNET 예측 오차 히트맵과 동일 표본 모델 비교](docs/images/cnet-accuracy-6h.png)](docs/images/cnet-accuracy-6h.png)
 
@@ -62,7 +64,7 @@ python3.13 -m venv .venv
 .venv/bin/python -B -m cnet serve runs/smoke
 ```
 
-[로컬 예측 화면](http://127.0.0.1:8080)에서 Q50·보정 Q90·성숙 실측·비 ML 값을 비교할 수 있습니다. [구조](docs/design.md), [실험과 한계](docs/experiments.md), [검증 명령](docs/reproduce.md), [공개 범위](docs/release.md), [라이선스 검토](docs/licenses.md)를 참고하세요. [English README](README.md)
+[로컬 예측 화면](http://127.0.0.1:8080)에서 Q50·보정 Q90·성숙 실측·비 ML 값을 비교할 수 있습니다. [구조](docs/design.md), [실험과 한계](docs/experiments.md), [검증 명령](docs/reproduce.md), [공개 범위](docs/release.md), [라이선스 검토](docs/licenses.md)를 참고하세요.
 
 ## 라이선스
 

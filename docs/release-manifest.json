@@ -18,13 +18,13 @@
     },
     {
       "path": "README.ko.md",
-      "bytes": 5457,
-      "sha256": "dd623b4bc1087659de3b4c14d00895255600505d292396cc3c68935638d4777f"
+      "bytes": 5631,
+      "sha256": "eefbabf11d35d2788acd7ba07f184da72e1b2c3406036e6f9acc871236e15b57"
     },
     {
       "path": "README.md",
-      "bytes": 6235,
-      "sha256": "688ec7884e7229624282011dd2642950808e4a74f4bdfc7f4cd04e92a5d2c0c8"
+      "bytes": 6295,
+      "sha256": "47cfd8ff0b55d90043ef7ba94547c31fd1b9b1160acc0a765a768a61c2b935e9"
     },
     {
       "path": "UPSTREAM-LICENSE",
@@ -148,8 +148,18 @@
     },
     {
       "path": "docs/experiments.md",
-      "bytes": 3302,
-      "sha256": "5fc41d55872c04337edcfd37f467972c77fff05c450a8cbc9c713b4d2afc56bf"
+      "bytes": 3564,
+      "sha256": "467e3bbda9693c10e1e5ba3a975ae41d062860765cf91d89b0d3ad424e9ef093"
+    },
+    {
+      "path": "docs/findings.html",
+      "bytes": 10087,
+      "sha256": "42d46a7b4b8630ed9f5d000daafc94c014fd3d7d9949ead62179c5359f82e2a7"
+    },
+    {
+      "path": "docs/images/cnet-accuracy-6h-en.png",
+      "bytes": 617158,
+      "sha256": "36e5345423eb4267130781781bc16bcb904f0137a7b5526a59ef8d2fc4de5668"
     },
     {
       "path": "docs/images/cnet-accuracy-6h.png",
@@ -157,19 +167,44 @@
       "sha256": "af63329d82e53c86fc9ffdd2f70a62959df36c4b653a6922f95c06fdcb009e02"
     },
     {
+      "path": "docs/images/cnet-cilium-control-en.png",
+      "bytes": 547770,
+      "sha256": "4eda142d3798a56afcc73e2676da5565d12125e0a27004c897cdbad22e771222"
+    },
+    {
       "path": "docs/images/cnet-cilium-control.png",
       "bytes": 491327,
       "sha256": "8bfe2b5ad8e42a283de140dcdc836ba8e21fff01521e278687a5a02272bbb45f"
     },
     {
-      "path": "docs/images/cnet-forecast.png",
-      "bytes": 294406,
-      "sha256": "77a685afbc9f7d16bfec224345a2740aa61b45b174b04118c623d7219af6c15b"
+      "path": "docs/images/cnet-forecast-best-en.png",
+      "bytes": 395979,
+      "sha256": "c836c619e64fab5c92f5fb0340b359b6a14b0270d0da85b392536c1a9c33f835"
+    },
+    {
+      "path": "docs/images/cnet-forecast-best-ko.png",
+      "bytes": 322875,
+      "sha256": "729f1f6e702c8ba91a5eb131df8139a7764ed8566f07edfa1dc3d96bd09edb7d"
+    },
+    {
+      "path": "docs/images/cnet-inference-flow-en.png",
+      "bytes": 589055,
+      "sha256": "251260fc2d03f56d61395dc4b3f6914f317f91eb8b492d58a2d7ad8ce89075b4"
     },
     {
       "path": "docs/images/cnet-inference-flow.png",
       "bytes": 553646,
       "sha256": "c436705b7a6ad88b6e5e89a23d74235fa44de96712438f9578ccf9cb24645ec6"
+    },
+    {
+      "path": "docs/images/cnet-key-findings-en.png",
+      "bytes": 301424,
+      "sha256": "7d39fe420a92f15bf2df3801f27e909449c74b6726be7bb8ccaa2f5887054832"
+    },
+    {
+      "path": "docs/images/cnet-key-findings-ko.png",
+      "bytes": 259753,
+      "sha256": "53175b3bb1c95fa3a96bc21f20d662af3eda67f01eca60e67e2cb4202cd9fe2c"
     },
     {
       "path": "docs/images/katib-experiment-details-full.png",
@@ -193,8 +228,8 @@
     },
     {
       "path": "docs/verification.md",
-      "bytes": 1495,
-      "sha256": "ba28e6009e8fd9f35cdc4921f599de956e1120168760ac042bb73e2b27924a10"
+      "bytes": 1520,
+      "sha256": "9f6f83028abe8276b0e392220186eb87ebc629fd6d40f56f40976611aeceaeff"
     },
     {
       "path": "examples/__init__.py",

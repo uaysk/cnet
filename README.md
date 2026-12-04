@@ -1,12 +1,14 @@
 # CNET · Network and resource forecasts on Tesla P40
 
+[한국어](README.ko.md)
+
 CNET applies stateful Mamba-3 to network, resource, and Cilium drop telemetry. It includes a Pascal-compatible implementation and a local synthetic workflow for training, forecasting, calibration, evaluation, and review.
 
 ## Key findings
 
-- CUDA Graph brought the FP32 resident request median from **2.72 ms to 0.840 ms** in the historical P40 comparison. The FP32 path retains recurrent state across requests.
-- The production pipeline keeps **event time, observation availability, and forecast issuance** separate. A 5- or 15-minute forecast is placed at its target-window end. Actuals and non-ML comparisons use available, aligned measurements.
-- The public synthetic workflow fits and checks the reused forecasting core without cluster credentials. Recreating the complete fitted production pipeline requires its private data, expert parameters, and environment.
+[![P40 latency comparisons for Triton fusion and CUDA Graph, a forecast issuance timeline, and the 690-origin development benchmark](docs/images/cnet-key-findings-en.png)](docs/images/cnet-key-findings-en.png)
+
+Historical P40 measurements. Triton fusion reduced a single eager step from **2.05 ms to 0.384 ms** and a step inside CUDA Graph from **0.253 ms to 0.109 ms**. CUDA Graph reduced the median resident CNET request from **2.72 ms to 0.840 ms**. [Benchmark details](docs/experiments.md#runtime-checks)
 
 ## Forecast errors on the common development benchmark
 
@@ -29,19 +31,19 @@ The selected CNET model and 19 non-ML methods were evaluated on the same develop
 
 ## Project evidence
 
-[![Actual CNET dashboard forecast charts with observed values and Q50–Q90 bands](docs/images/cnet-forecast.png)](docs/images/cnet-forecast.png)
+[![Actual CNET dashboard forecast charts with observed values and Q50–Q90 bands](docs/images/cnet-forecast-best-en.png)](docs/images/cnet-forecast-best-en.png)
 
-*Live CNET forecasts for 5-minute transmit and receive bandwidth. The observed line appears alongside calibrated Q90 and the Q50–Q90 band wherever measurements have arrived.*
+*The Live Forecasts tab shows 5-minute transmit and receive bandwidth from Dec 3 at 23:00 to Dec 4 at 00:00 KST. This hour had the lowest average normalized MAE (**13.91%**) among 252 one-hour workload windows with complete, varying TX and RX observations. Both charts show calibrated Q90, observations and the Q50–Q90 band.*
 
-[![CNET forecast-accuracy heatmap and common-sample model comparison](docs/images/cnet-accuracy-6h.png)](docs/images/cnet-accuracy-6h.png)
+[![CNET forecast-accuracy heatmap and common-sample model comparison](docs/images/cnet-accuracy-6h-en.png)](docs/images/cnet-accuracy-6h-en.png)
 
 *The accuracy view shows six hours, from Dec 3 at 19:30 to Dec 4 at 01:30 KST. All 96 heatmap cells contain matched forecasts and observations. The model comparison uses common samples.*
 
-[![Cilium control tab with resource requests and network rate recommendations](docs/images/cnet-cilium-control.png)](docs/images/cnet-cilium-control.png)
+[![Cilium control tab with resource requests and network rate recommendations](docs/images/cnet-cilium-control-en.png)](docs/images/cnet-cilium-control-en.png)
 
 *The Cilium tab shows observed CPU and memory requests and limits, service RX/TX limits, and ML recommendations. Infrastructure identifiers are replaced.*
 
-[![Captured CNET dashboard inference graph](docs/images/cnet-inference-flow.png)](docs/images/cnet-inference-flow.png)
+[![Captured CNET dashboard inference graph](docs/images/cnet-inference-flow-en.png)](docs/images/cnet-inference-flow-en.png)
 
 *Actual CNET dashboard graph showing telemetry ingestion, parallel recurrent and expert paths, calibration, and final output.*
 
@@ -75,7 +77,7 @@ Open [the local forecast explorer](http://127.0.0.1:8080). The service exposes a
 | KServe and Kubeflow examples | [deployment](deployment/), [Kubeflow compiler](examples/kubeflow_pipeline.py) |
 | Pinned upstream comparison and P40 benchmarks | [tools](tools/), [experiment evidence](docs/experiments.md) |
 
-See the [architecture](docs/design.md), [test and deployment commands](docs/reproduce.md), [release inventory and limitations](docs/release.md), and [license review](docs/licenses.md). [한국어 README](README.ko.md)
+See the [architecture](docs/design.md), [test and deployment commands](docs/reproduce.md), [release inventory and limitations](docs/release.md), and [license review](docs/licenses.md).
 
 ## License
 

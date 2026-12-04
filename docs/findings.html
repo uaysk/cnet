@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>CNET Key Findings</title>
+  <style>
+    :root { color-scheme:dark; --paper:#111113; --card:#1a1b1e; --inset:#222327;
+      --text:#f7f7f8; --muted:#b5b6be; --teal:#82e2ca; --purple:#c7b6ff; --amber:#f5cd8e;
+      font-family:Pretendard,system-ui,-apple-system,BlinkMacSystemFont,sans-serif; }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--paper); color:var(--text); }
+    main { width:min(100%,1380px); margin:auto; padding:38px 44px 37px; }
+    header { display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:25px; }
+    h1,h2,p { margin:0; }
+    h1 { font-size:66px; line-height:1.03; letter-spacing:-.055em; margin-bottom:11px; }
+    h2 { font-size:25px; line-height:1.12; letter-spacing:-.025em; margin-bottom:9px; }
+    p { color:var(--muted); font-size:17px; line-height:1.5; }
+    .scope { max-width:270px;text-align:right;font-weight:600;color:var(--teal); }
+    .grid { display:grid; grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr); gap:16px; }
+    section { border-radius:20px; background:var(--card); padding:25px 28px; }
+    .kernel { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:9px; margin:20px 0 17px; }
+    .kernel span { position:relative; display:grid; place-items:center; min-height:53px; padding:7px 9px;
+      border-radius:9px; background:#223831; color:#bef0e1; font-size:15px; font-weight:720; text-align:center; }
+    .kernel span:not(:last-child)::after { content:'→'; position:absolute; z-index:1; right:-11px; color:var(--teal); }
+    .latencies { display:grid; gap:11px; }
+    .latency { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:15px; align-items:baseline; }
+    .latency .name { font-size:16px; font-weight:660; }
+    .latency .value { font-variant-numeric:tabular-nums; font-size:20px; font-weight:720; white-space:nowrap; }
+    .latency .value b { color:var(--teal); }
+    .track { margin-top:6px; grid-column:1/-1; height:7px; overflow:hidden; background:#3c3d42; border-radius:15px; }
+    .track span { display:block; height:100%; background:var(--teal); border-radius:15px; }
+    .graph { display:flex; flex-direction:column; }
+    .graph .latencies { margin-top:auto; padding-top:19px; }
+    .slots { display:flex; align-items:center; gap:19px; padding:14px 14px 14px 18px; background:var(--inset);
+      border-radius:12px; margin-top:19px; min-height:79px; }
+    .slot-stack { display:grid; grid-template-columns:repeat(3,14px); gap:4px; flex:none; }
+    .slot-stack i { width:14px; height:13px; border-radius:3px; background:#53796f; }
+    .slot-stack i:nth-child(3n+2) { background:var(--teal); }
+    .slots b { font-size:17px; line-height:1.23; }
+    .slots small { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
+    .clock { margin:18px 0 5px; display:grid; grid-template-columns:repeat(4,1fr); position:relative; }
+    .clock::before { content:''; position:absolute; height:3px; top:14px; left:10px; right:20%; background:#44454c; }
+    .clock div { min-width:0; position:relative; padding-right:7px; }
+    .clock i { display:block; width:15px; height:15px; border-radius:100%; margin:8px 0 8px; background:#a5a6af; }
+    .clock div:nth-child(2) i,.clock div:nth-child(3) i { background:var(--purple); }
+    .clock div:last-child i { background:var(--teal); }
+    .clock b { font-size:16px; display:block; }
+    .clock small { font-size:13px; color:var(--muted); display:block; margin-top:3px; line-height:1.3; }
+    .numbers { display:grid; grid-template-columns:repeat(3,1fr); gap:11px; margin:19px 0 12px; }
+    .numbers div { display:grid; gap:4px; align-content:start; }
+    .numbers b { font-size:clamp(28px,3vw,46px); line-height:1; letter-spacing:-.045em; }
+    .numbers small { font-size:14px; color:var(--muted); }
+    .caution { color:var(--amber); font-size:15px; margin-top:13px; }
+    footer { color:var(--muted); font-size:13px; margin-top:19px; line-height:1.4; }
+    @media (max-width:850px){ main{padding:26px 19px} header{display:block} .scope{text-align:left;margin-top:10px}
+      .grid{grid-template-columns:1fr} h1{font-size:48px} section{padding:22px 20px} }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div><h1 data-copy="heading">Key Findings</h1><p data-copy="subtitle">CNET · Stateful network and resource forecasts</p></div>
+    <p class="scope" data-copy="scope">Tesla P40 · Pascal SM61 · FP32</p>
+  </header>
+  <div class="grid">
+    <section>
+      <h2 data-copy="fusionTitle">One Triton kernel for the recurrent step</h2>
+      <p data-copy="fusionBody">RMS normalization, rotation, state update, and readout with gating run together after input projection.</p>
+      <div class="kernel" aria-hidden="true">
+        <span>RMSNorm</span><span data-copy="rotate">Rotation</span><span data-copy="update">State update</span><span data-copy="readout">Gated readout</span>
+      </div>
+      <div class="latencies">
+        <div class="latency"><span class="name" data-copy="eager">Eager single step</span>
+          <span class="value">2.05 → <b>0.384 ms</b></span><div class="track" aria-hidden="true"><span style="width:18.73%"></span></div></div>
+        <div class="latency"><span class="name" data-copy="inside">Single step inside CUDA Graph</span>
+          <span class="value">0.253 → <b>0.109 ms</b></span><div class="track" aria-hidden="true"><span style="width:43.08%"></span></div></div>
+      </div>
+    </section>
+    <section class="graph">
+      <h2 data-copy="graphTitle">CUDA Graph for the full resident request</h2>
+      <p data-copy="graphBody">Resident slots keep recurrent state on the GPU between requests.</p>
+      <div class="slots">
+        <div class="slot-stack" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div><b data-copy="slotTitle">Resident GPU slots</b><small data-copy="slotBody">State reads and updates stay in the captured graph</small></div>
+      </div>
+      <div class="latencies">
+        <div class="latency"><span class="name" data-copy="request">CNET request median</span>
+          <span class="value">2.72 → <b>0.840 ms</b></span><div class="track" aria-hidden="true"><span style="width:30.88%"></span></div></div>
+      </div>
+    </section>
+    <section>
+      <h2 data-copy="clockTitle">Compare by target window end</h2>
+      <p data-copy="clockBody">The dashboard places forecasts at the time they predict and scores them once matching observations arrive.</p>
+      <div class="clock" role="img" data-label="clockLabel" aria-label="Forecast origin, five- and fifteen-minute targets, then available observations">
+        <div><i></i><b data-copy="issue">Issue</b><small data-copy="origin">Origin</small></div>
+        <div><i></i><b data-copy="five">+5 min</b><small data-copy="target">Target ends</small></div>
+        <div><i></i><b data-copy="fifteen">+15 min</b><small data-copy="target">Target ends</small></div>
+        <div><i></i><b data-copy="available">Available</b><small data-copy="actual">Observed values</small></div>
+      </div>
+    </section>
+    <section>
+      <h2 data-copy="benchmark">Common development benchmark</h2>
+      <div class="numbers">
+        <div><b>690</b><small data-copy="origins">Forecast origins</small></div>
+        <div><b>13</b><small data-copy="targets">Forecast targets</small></div>
+        <div><b>388,671</b><small data-copy="cells">Valid evaluation cells</small></div>
+      </div>
+      <p data-copy="metrics">12 scoring metrics compared with 19 non-ML methods.</p>
+      <p class="caution" data-copy="independent">Independent evaluation pending.</p>
+    </section>
+  </div>
+  <footer data-copy="footer">Historical P40 measurements with prepared inputs. Each bar compares its own before/after measurements.</footer>
+</main>
+<script>
+  const korean = {
+    heading:"주요 시사점",subtitle:"CNET · 상태를 이어 쓰는 네트워크·자원 예측",
+    fusionTitle:"재귀 스텝을 Triton 커널 하나로 융합",
+    fusionBody:"입력 투영 후 RMS 정규화, 회전, 상태 갱신, 게이트를 적용한 상태 읽기를 한 커널에서 처리합니다.",
+    rotate:"회전",update:"상태 갱신",readout:"게이트·상태 읽기",
+    eager:"Eager 단일 스텝",inside:"CUDA Graph 안의 단일 스텝",
+    graphTitle:"CUDA Graph로 GPU 상주 요청 가속",
+    graphBody:"상주 슬롯이 요청 사이의 재귀 상태를 GPU에 보관합니다.",
+    slotTitle:"GPU 상주 슬롯",slotBody:"캡처된 그래프에서 상태를 읽고 갱신",
+    request:"CNET 요청 중앙값",clockTitle:"타깃 구간 종료 시각으로 비교",
+    clockBody:"대시보드는 예측값을 타깃 시각에 놓고, 대응하는 실측이 들어오면 오차를 계산합니다.",
+    clockLabel:"발행 원점, 5분과 15분 타깃, 이후 도착하는 실제값",
+    issue:"예측 발행",origin:"원점",five:"+5분",fifteen:"+15분",target:"타깃 종료",available:"실측 가용",actual:"실제값 도착",
+    benchmark:"공통 개발 평가",origins:"예측 원점",targets:"예측 타깃",cells:"유효 평가 셀",
+    metrics:"오차 지표 12개를 비 ML 방법 19종과 비교했습니다.",
+    independent:"독립 평가 미확정.",
+    footer:"사전에 준비한 입력으로 측정한 기존 P40 결과입니다. 각 막대는 해당 항목의 변경 전후 측정값을 비교합니다."
+  }
+  if (new URLSearchParams(location.search).get("lang") === "ko") {
+    document.documentElement.lang = "ko"
+    document.title = "CNET 주요 시사점"
+    for (const element of document.querySelectorAll("[data-copy]")) {
+      const text = korean[element.dataset.copy]
+      if (text) element.textContent = text
+    }
+    for (const element of document.querySelectorAll("[data-label]")) {
+      element.setAttribute("aria-label", korean[element.dataset.label])
+    }
+  }
+</script>
+</body>
+</html>

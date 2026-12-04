@@ -19,6 +19,6 @@ The common development population contained **70 entities, 13 targets, 690 origi
 
 ## Runtime checks
 
-The historical P40 comparison measured **2.72 → 0.840 ms** median for the resident CNET request after graph capture. Prepared benchmark requests and production end-to-end latency measure different work. Performance numbers are historical samples on one runtime and workload shape.
+The Triton step fuses RMS normalization, rotation, trapezoidal state updates, and gated readout after input projection. On P40, fusion reduced the eager single step from **2.05 to 0.384 ms** and the step inside an existing CUDA Graph from **0.253 to 0.109 ms**. The historical P40 comparison measured **2.72 → 0.840 ms** median for the resident CNET request after graph capture. Prepared benchmark requests and production end-to-end latency measure different work. Performance numbers are historical samples on one runtime and workload shape.
 
 The release preparation checked the public CPU profile against the [pinned Mamba upstream](https://github.com/state-spaces/mamba/tree/e9594ce1c732d97440f0332fdc43170a2294dbfa). It covers forward, chunk and step execution, gradient comparison, long state replay and stream restart. The repository also provides local SISO/MIMO and synthetic workflow regression tests. [Run instructions](reproduce.md)
