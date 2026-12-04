@@ -6,28 +6,15 @@ CNET은 Mamba-3 상태를 이어 쓰며 네트워크 트래픽, 리소스 사용
 
 ## 주요 시사점
 
-[![P40에서의 Triton 융합 및 CUDA Graph 지연 비교, 예측·실측 타임라인, 예측 원점 690개 개발 평가](docs/images/cnet-key-findings-ko.png)](docs/images/cnet-key-findings-ko.png)
+[![P40 지연 개선, 예측·실측 타임라인, 공통 개발 평가의 워크로드 트래픽 정확도](docs/images/cnet-key-findings-accuracy-ko.png)](docs/images/cnet-key-findings-accuracy-ko.png)
 
 기존 P40 비교에서 Triton 커널 융합은 eager 단일 스텝을 **2.05ms에서 0.384ms**, CUDA Graph 내부 단일 스텝을 **0.253ms에서 0.109ms**로 줄였습니다. CUDA Graph를 적용한 GPU 상주 CNET 요청의 중앙값은 **2.72ms에서 0.840ms**로 줄었습니다. [측정 상세](docs/experiments.md#runtime-checks)
 
 ## 공통 개발 평가의 예측 오차
 
-채택한 CNET 모델과 비 ML 방법 19종을 같은 공통 개발 평가에서 비교했습니다. 전체 평가 범위는 개체 70개, 타깃 13개, 예측 원점 690개, 유효 셀 388,671개입니다. 각 행의 비 ML 값은 해당 지표에서 평가 가능한 방법 중 가장 낮은 오차입니다. 오차는 낮을수록 좋으며 차이는 `100 × (ML / 비 ML − 1)`입니다. nMAE는 정규화 평균 절대 오차이고, Q90 초과량은 실측이 Q90을 넘어선 크기를 정규화한 값입니다. 독립 평가는 미확정입니다. [채점 구현](cnet/scoring.py)
+공통 개발 평가의 전체 범위는 개체 70개, 타깃 13개, 예측 원점 690개, 유효 셀 388,671개입니다. 이미지에는 CNET과 선택한 비 ML 방법 13종의 점수를 표시했습니다. 청록색은 지표별 최저 오차, 보라색 테두리는 최우수 비 ML 방식입니다. 마지막 열은 그 비 ML 점수를 기준으로 계산한 상대·절대 오차 차이이며 음수는 CNET 오차가 더 낮다는 뜻입니다. 대시는 해당 방법의 점수가 산출되지 않은 지표입니다. 독립 평가는 미확정입니다. [채점 구현](cnet/scoring.py)
 
-| ID | 오차 지표 | CNET ML | 최우수 비 ML | 비 ML 방법 | ML 오차 차이 |
-| --- | --- | ---: | ---: | --- | ---: |
-| M01 | 에이전트 CPU nMAE | 0.01660167 | 0.01820161 | `historical-residual-selection` | -8.79% |
-| M02 | 에이전트 메모리(WSS) nMAE | 0.01526505 | 0.01546493 | `markov-state-residual` | -1.29% |
-| M03 | 에이전트 CPU Q90 핀볼 손실 | 0.00645234 | 0.00661485 | `historical-residual-selection` | -2.46% |
-| M04 | 에이전트 메모리 Q90 핀볼 손실 | 0.00406551 | 0.00442678 | `ewma10` | -8.16% |
-| M05 | 에이전트 CPU Q90 정규화 초과량 | 0.00280926 | 0.00079660 | `seasonal-naive-24h` | +252.66% |
-| M06 | 에이전트 메모리 Q90 정규화 초과량 | 0.00127618 | 0.00216386 | `last-value` | -41.02% |
-| M07 | 노드 트래픽 nMAE | 0.24623202 | 0.30349551 | `historical-residual-selection` | -18.87% |
-| M08 | 워크로드 트래픽 nMAE | 0.07193613 | 0.07357446 | `historical-residual-selection` | -2.23% |
-| M09 | 피크 트래픽 nMAE | 0.53496949 | 0.60234043 | `ewma40` | -11.18% |
-| M10 | 워크로드 CPU·메모리 nMAE | 0.03336157 | 0.03807035 | `ewma40` | -12.37% |
-| M11 | Cilium 드롭 nMAE | 0.29315249 | 0.29321409 | `rolling-quantile-60m` | -0.02% |
-| M12 | Cilium 드롭 Q90 핀볼 손실 | 0.15104670 | 0.15977924 | `markov-state-residual` | -5.47% |
+[![CNET과 비 ML 방법 13종의 지표별 오차, 최우수 방식, CNET의 상대·절대 오차 차이](docs/images/cnet-forecast-error-matrix-ko.png)](docs/images/cnet-forecast-error-matrix-ko.png)
 
 ## 작업과 결과 화면
 

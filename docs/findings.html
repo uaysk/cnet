@@ -52,6 +52,15 @@
     .numbers div { display:grid; gap:4px; align-content:start; }
     .numbers b { font-size:clamp(28px,3vw,46px); line-height:1; letter-spacing:-.045em; }
     .numbers small { font-size:14px; color:var(--muted); }
+    .accuracy { background:var(--inset); border-radius:12px; padding:13px 14px; margin-top:15px; }
+    .accuracy-heading { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px; }
+    .accuracy-heading b { font-weight:720; font-size:15px; }
+    .accuracy-heading strong { color:var(--teal); font-size:15px; }
+    .accuracy-values { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:10px; }
+    .accuracy-values span { display:grid; gap:3px; }
+    .accuracy-values small { font-size:13px; color:var(--muted); }
+    .accuracy-values b { font-size:22px; font-variant-numeric:tabular-nums; line-height:1.1; color:var(--teal); }
+    .accuracy-values .baseline b { color:var(--purple); }
     .caution { color:var(--amber); font-size:15px; margin-top:13px; }
     footer { color:var(--muted); font-size:13px; margin-top:19px; line-height:1.4; }
     @media (max-width:850px){ main{padding:26px 19px} header{display:block} .scope{text-align:left;margin-top:10px}
@@ -107,7 +116,14 @@
         <div><b>13</b><small data-copy="targets">Forecast targets</small></div>
         <div><b>388,671</b><small data-copy="cells">Valid evaluation cells</small></div>
       </div>
-      <p data-copy="metrics">12 scoring metrics compared with 19 non-ML methods.</p>
+      <p data-copy="metrics">CNET had the lowest error on 11 of 12 metrics against the 13 non-ML methods shown.</p>
+      <div class="accuracy">
+        <div class="accuracy-heading"><b data-copy="accuracyMetric">Workload traffic nMAE</b><strong data-copy="accuracyGain">2.23% lower error</strong></div>
+        <div class="accuracy-values">
+          <span><small>CNET ML</small><b>0.07194</b></span>
+          <span class="baseline"><small data-copy="accuracyBaseline">Best non-ML · Historical residual selection</small><b>0.07357</b></span>
+        </div>
+      </div>
       <p class="caution" data-copy="independent">Independent evaluation pending.</p>
     </section>
   </div>
@@ -128,7 +144,9 @@
     clockLabel:"발행 원점, 5분과 15분 타깃, 이후 도착하는 실제값",
     issue:"예측 발행",origin:"원점",five:"+5분",fifteen:"+15분",target:"타깃 종료",available:"실측 가용",actual:"실제값 도착",
     benchmark:"공통 개발 평가",origins:"예측 원점",targets:"예측 타깃",cells:"유효 평가 셀",
-    metrics:"오차 지표 12개를 비 ML 방법 19종과 비교했습니다.",
+    metrics:"표시된 비 ML 13종과 비교했을 때 12개 중 11개 지표에서 CNET의 오차가 가장 낮았습니다.",
+    accuracyMetric:"워크로드 트래픽 nMAE",accuracyGain:"오차 2.23% 감소",
+    accuracyBaseline:"최우수 비 ML · 과거 잔차 선택",
     independent:"독립 평가 미확정.",
     footer:"사전에 준비한 입력으로 측정한 기존 P40 결과입니다. 각 막대는 해당 항목의 변경 전후 측정값을 비교합니다."
   }
