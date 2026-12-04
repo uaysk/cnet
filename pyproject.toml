@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cnet-forecast"
+version = "0.1.0"
+description = "Pascal Mamba-3 and reproducible network resource forecasting"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.2", "torch>=2.6"]
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "UPSTREAM-LICENSE"]
+
+[project.optional-dependencies]
+verification = ["einops>=0.8"]
+kubeflow = ["kfp==2.16.1"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cnet", "mamba3_p40", "examples", "tools"]
+
+[tool.setuptools.package-data]
+cnet = ["dashboard.html", "score_contract.json"]

@@ -1,0 +1,64 @@
+{
+  "metrics": [
+    {
+      "name": "agent_cpu_nmae",
+      "upper": 0.00961113,
+      "weight": 0.1
+    },
+    {
+      "name": "agent_wss_nmae",
+      "upper": 0.007732465,
+      "weight": 0.1
+    },
+    {
+      "name": "agent_cpu_q90_pinball",
+      "upper": 0.00326614,
+      "weight": 0.1
+    },
+    {
+      "name": "agent_wss_q90_pinball",
+      "upper": 0.00221339,
+      "weight": 0.1
+    },
+    {
+      "name": "agent_cpu_q90_exceedance",
+      "upper": 0.0003983,
+      "weight": 0.05
+    },
+    {
+      "name": "agent_wss_q90_exceedance",
+      "upper": 0.00108193,
+      "weight": 0.05
+    },
+    {
+      "name": "node_traffic_nmae",
+      "upper": 0.15823192,
+      "weight": 0.1
+    },
+    {
+      "name": "workload_traffic_nmae",
+      "upper": 0.04268791,
+      "weight": 0.1
+    },
+    {
+      "name": "traffic_peak_nmae",
+      "upper": 0.301170215,
+      "weight": 0.1
+    },
+    {
+      "name": "workload_resource_nmae",
+      "upper": 0.018485135,
+      "weight": 0.1
+    },
+    {
+      "name": "drop_nmae",
+      "upper": 0.146607045,
+      "weight": 0.05
+    },
+    {
+      "name": "drop_q90_pinball",
+      "upper": 0.07988962,
+      "weight": 0.05
+    }
+  ]
+}

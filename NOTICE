@@ -1,0 +1,8 @@
+This work adapts the Mamba-3 SISO, MIMO and structured state space duality
+algorithms from https://github.com/state-spaces/mamba at revision
+e9594ce1c732d97440f0332fdc43170a2294dbfa.
+
+Mamba-3 module and SISO test reference copyright Dao AI Lab and Goombalab.
+Minimal SSD implementation copyright (c) 2024 Albert Gu and Tri Dao.
+The referenced upstream code is licensed under the Apache License 2.0.
+See UPSTREAM-LICENSE.

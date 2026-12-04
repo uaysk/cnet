@@ -1,0 +1,305 @@
+{
+  "schema": "cnet-public-release-inventory-v1",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 302,
+      "sha256": "ddc83029037c45c997e68e73a5cdc5ae359323b69ba7ea77cd04e364f7c40ff2"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 421,
+      "sha256": "e1e6ed237468ee56c830817b6c3ede6555daa47dff8fd34b2f80731cf6ba4e8d"
+    },
+    {
+      "path": "README.ko.md",
+      "bytes": 2655,
+      "sha256": "a8fabe5752da2a70b0fe8df2efb2741651f47464b4057e8f4751f708bc7fb95a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3735,
+      "sha256": "53858946211eb9b96ab61ee872ffe9a3f42fc145eaeaa3f31633add9573ba2ad"
+    },
+    {
+      "path": "UPSTREAM-LICENSE",
+      "bytes": 11348,
+      "sha256": "760939b000194d04548ede6a857bbe735d1695d8422ec85955c8e2bd7f4b95c5"
+    },
+    {
+      "path": "cnet/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "cnet/__main__.py",
+      "bytes": 2262,
+      "sha256": "24ab33116a62b6b8cfdc6ce282b26416fed3a52b45159682f332cac9fa2ac918"
+    },
+    {
+      "path": "cnet/baselines.py",
+      "bytes": 1828,
+      "sha256": "3106b992f92291c62c90bf60eec419986279f4b3aae600b6a4f6ea3cdc09496b"
+    },
+    {
+      "path": "cnet/calibration.py",
+      "bytes": 842,
+      "sha256": "8a2ee34513cd7713cd2708b8d3b2844ebb6c11a33fb1257f0237027eb1070b5e"
+    },
+    {
+      "path": "cnet/compiled_recurrence.py",
+      "bytes": 6741,
+      "sha256": "397c1d9d787f2d0e18f51ce5abe088abba8ba0b8a0ad804e2a5837a1c396856b"
+    },
+    {
+      "path": "cnet/dashboard.html",
+      "bytes": 4516,
+      "sha256": "2bc0e0605068e96d46ff52ba71aaf92ba76769f151a20c7f7639f57a508ae69e"
+    },
+    {
+      "path": "cnet/expert_kernels.py",
+      "bytes": 1366,
+      "sha256": "2551655df5ea421bc07365457e1b34e66d5314de7124efc7cfe5a058063a9b7c"
+    },
+    {
+      "path": "cnet/features.py",
+      "bytes": 4646,
+      "sha256": "e297c40c8a997ee2b38f586aa04f5b2353a38714a1161a94bc5c65a8211175c4"
+    },
+    {
+      "path": "cnet/fit.py",
+      "bytes": 6592,
+      "sha256": "71654006094e607733ec31799e96b461cb997a1e5eec017678978fc4ea7fdad8"
+    },
+    {
+      "path": "cnet/forecast_contract.py",
+      "bytes": 5664,
+      "sha256": "c8f49bc2f1c85895c6328e88fedf0bb699bfe661a1029245a9aa4bab92783a62"
+    },
+    {
+      "path": "cnet/forecast_experts.py",
+      "bytes": 3721,
+      "sha256": "8b6e199862c72c67b7626f640e29a1106ea3a774f1057b9742455745e00e6dcc"
+    },
+    {
+      "path": "cnet/model.py",
+      "bytes": 14040,
+      "sha256": "674b1c0c210b9a347a15669ece2d2649903df44fd7f70f05ad2d997e70dcf258"
+    },
+    {
+      "path": "cnet/panel.py",
+      "bytes": 6830,
+      "sha256": "9e12b745c3f60d58a75f995b59e812099c49b717c0af1176dd036904f33d5ba6"
+    },
+    {
+      "path": "cnet/score_contract.json",
+      "bytes": 1185,
+      "sha256": "2205bb05ce8a906c909a90bb2807f08b9edafea0afde948e58f1a3498e7b9235"
+    },
+    {
+      "path": "cnet/scoring.py",
+      "bytes": 5016,
+      "sha256": "955f901f674e9ea8e6f9b277846d0bc426b3e56f04f0ea0cc42456fe17f8bf71"
+    },
+    {
+      "path": "cnet/service.py",
+      "bytes": 6344,
+      "sha256": "c74a91374b6777c4e822db8c3da21ec776affb5fae79479f4f17bf611d56ffb8"
+    },
+    {
+      "path": "cnet/synthetic.py",
+      "bytes": 1288,
+      "sha256": "6c1beff4e2d4b41876d02a7e5bdb785c7749d713b8280b05f30ee5766180e641"
+    },
+    {
+      "path": "cnet/targets.py",
+      "bytes": 1011,
+      "sha256": "00877d45cddc878699f50acc59c5845898c0b18a7225c298f566a0964f661a6a"
+    },
+    {
+      "path": "cnet/trailing.py",
+      "bytes": 1621,
+      "sha256": "b08ac9524f8fb6ed76e7746f0f6ef42c215f16cb65966ed5ab3c88d96a23edd8"
+    },
+    {
+      "path": "cnet/workflow.py",
+      "bytes": 6018,
+      "sha256": "ff15ddfa5252733256ec58c9d9b8274c86f292f2bbfda1e38252b08add5995e6"
+    },
+    {
+      "path": "deployment/Dockerfile",
+      "bytes": 470,
+      "sha256": "ab0337b080566b243ae504671b5381637c641d4fe2306529a1012d712125a852"
+    },
+    {
+      "path": "deployment/kserve.yaml",
+      "bytes": 832,
+      "sha256": "70d424b105db15c5eda437379ea2d98841cf713a07f5625cb871156056f9a417"
+    },
+    {
+      "path": "docs/design.md",
+      "bytes": 2597,
+      "sha256": "b56351c3f7981ffa76eaa618952b7bf37b452a8bdf1e894f9f83e9af554f8401"
+    },
+    {
+      "path": "docs/experiments.md",
+      "bytes": 3228,
+      "sha256": "f88187532b4f25f1cb244392083eeb7fb0337f6f13321ff44c98f517e8b37553"
+    },
+    {
+      "path": "docs/images/cnet-inference-flow.png",
+      "bytes": 114164,
+      "sha256": "1c8cda67df385029b68406b42118263e8a5e11ba8a08a41122f59fce96156a04"
+    },
+    {
+      "path": "docs/images/katib-experiment-details.png",
+      "bytes": 123349,
+      "sha256": "a2a682dec01b975e481af03f66781ddab18ea65ec28551e6f4d79722118498a2"
+    },
+    {
+      "path": "docs/images/kubeflow-run-settings.png",
+      "bytes": 26798,
+      "sha256": "bde2325d31774469ba9e37b03b034c154283527438a44db363c326fcb81bdc9e"
+    },
+    {
+      "path": "docs/licenses.md",
+      "bytes": 2343,
+      "sha256": "0fc7df94f6aa2ed8d413081101b367793743b784197028414631c7b30c011b6e"
+    },
+    {
+      "path": "docs/release.md",
+      "bytes": 2164,
+      "sha256": "695d28f6e44f7e75eb36f14ca4fade73c4b003f510608bf185ad926015fdc85d"
+    },
+    {
+      "path": "docs/reproduce.md",
+      "bytes": 3877,
+      "sha256": "8fcf801e27a6b1c59d8406f8afff2b130c842a20c9325e094b6c3712529f9d9c"
+    },
+    {
+      "path": "docs/verification.md",
+      "bytes": 1427,
+      "sha256": "c37044b74dfab135adfc8944a999ae19dfdfeec0a6c22d7976861679b93e5d3a"
+    },
+    {
+      "path": "examples/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "examples/cnet.py",
+      "bytes": 11974,
+      "sha256": "6cbc8a4cea3044a0473ce08ba86986d0348f5ba68353d0ff2602274a46215c77"
+    },
+    {
+      "path": "examples/cnet_batch.py",
+      "bytes": 10042,
+      "sha256": "75907c528cd6bcd09176c387b09e9ea2ef17de486cf305f03d1276d990ceec13"
+    },
+    {
+      "path": "examples/kubeflow_pipeline.py",
+      "bytes": 1722,
+      "sha256": "fcaff2b6bc4c0b43c89bfe8d5b110edc09853154ddb59a574dd9e860d75a846c"
+    },
+    {
+      "path": "locks/cpu-py313-linux-x86_64.txt",
+      "bytes": 1394,
+      "sha256": "480fda3e4b67bbafd914f028f03f209ef5a53e50759e3a5484b53d67a002e36b"
+    },
+    {
+      "path": "locks/kfp-py313-linux-x86_64.txt",
+      "bytes": 3755,
+      "sha256": "8814ee347daad977fb78d6a501d2ccc014fe8e8e8f8628ae45701c95f54e8bc8"
+    },
+    {
+      "path": "locks/pascal-verified.txt",
+      "bytes": 2179,
+      "sha256": "4aced5866a54610247e9d70897c6593e5675c9189801bf5dcb6cdfeb7f531b5a"
+    },
+    {
+      "path": "mamba3_p40/__init__.py",
+      "bytes": 122,
+      "sha256": "13401c0f9bcb61430d551c804b36a7d2762acc8bec5d560b68d9f27c0c1cbf9c"
+    },
+    {
+      "path": "mamba3_p40/dp4a.py",
+      "bytes": 2638,
+      "sha256": "4ad5d60d7696f86c284ff32d419a4d00daea09b8f8081dd6d8f825e88203a1ae"
+    },
+    {
+      "path": "mamba3_p40/graph.py",
+      "bytes": 4926,
+      "sha256": "c324b86bf1633c1286a2d0890d52d67bf3aa537f61a48407181244e0123b0c6d"
+    },
+    {
+      "path": "mamba3_p40/mimo.py",
+      "bytes": 8526,
+      "sha256": "0f139ab345a56689ef77a52e1f87806cd232c61c35784c0ae37adcc8242a5aa4"
+    },
+    {
+      "path": "mamba3_p40/pascal.py",
+      "bytes": 22371,
+      "sha256": "fc68d8aa9d7c14ff1e9a84178d499229093996565f864b0eaa03f98a7a0d4007"
+    },
+    {
+      "path": "mamba3_p40/siso.py",
+      "bytes": 21567,
+      "sha256": "23261b17d111153130e6f65e8b20876593a6c557bb001a372313716610512d1e"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 660,
+      "sha256": "7b2ec06c1e13085bce1159162fdee15f7f8fa59ad608b3ac0bcc84cf6fbd4b74"
+    },
+    {
+      "path": "tests/test_experts.py",
+      "bytes": 883,
+      "sha256": "df95ae189f16627a91ccdc681bdfb19a774c3b3ffcdf4e01e09dfb105d10c848"
+    },
+    {
+      "path": "tests/test_forecasting.py",
+      "bytes": 2376,
+      "sha256": "da576adb2ae7fe9155b25db22d6ff4627299dd49e9abbbb148d945dc247879d8"
+    },
+    {
+      "path": "tests/test_recurrence.py",
+      "bytes": 1940,
+      "sha256": "1413f52a50049c761af24db9c1e3440030f5f510ab7923006f50802d2bac2800"
+    },
+    {
+      "path": "tests/test_service.py",
+      "bytes": 2507,
+      "sha256": "50f873939b5d713e2c5c5568f6e967f3361a8e207fc626ce6c9efc2fb7095c8e"
+    },
+    {
+      "path": "tools/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tools/benchmark.py",
+      "bytes": 8564,
+      "sha256": "6e9bc8c4cf9989cd7d44c142ef3f2d1ef12071aee71d0077acb3e539cd46d553"
+    },
+    {
+      "path": "tools/bootstrap_p40.sh",
+      "bytes": 515,
+      "sha256": "8ba0862f74a519fa0b2adf29fe628fac9d494ec28f318af74a3620af189dc595"
+    },
+    {
+      "path": "tools/optimize.py",
+      "bytes": 21493,
+      "sha256": "2d89b33b13ea4448cbcd63ee12554735b47a40825d0b3696f373e636a9c94fec"
+    },
+    {
+      "path": "tools/verify.py",
+      "bytes": 13916,
+      "sha256": "4b59624fcbe43a1646fe703fb418e6c13778249a4caae5b7dee2f550b1ee54db"
+    }
+  ]
+}

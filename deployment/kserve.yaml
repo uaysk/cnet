@@ -1,0 +1,33 @@
+apiVersion: serving.kserve.io/v1beta1
+kind: InferenceService
+metadata:
+  name: cnet-fixture
+  annotations:
+    serving.kserve.io/deploymentMode: Standard
+  labels:
+    networking.kserve.io/visibility: cluster-local
+spec:
+  predictor:
+    minReplicas: 1
+    maxReplicas: 1
+    automountServiceAccountToken: false
+    containers:
+      - name: kserve-container
+        image: example.invalid/cnet-fixture:0.1.0
+        ports:
+          - containerPort: 8080
+        readinessProbe:
+          httpGet:
+            path: /v2/health/ready
+            port: 8080
+        securityContext:
+          allowPrivilegeEscalation: false
+          runAsNonRoot: true
+          capabilities:
+            drop: [ALL]
+        resources:
+          requests:
+            cpu: 100m
+            memory: 256Mi
+          limits:
+            memory: 768Mi

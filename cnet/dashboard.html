@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNET synthetic forecast explorer</title>
+<style>
+  :root { color-scheme: dark; font: 16px system-ui, sans-serif; background:#101315; color:#edf3f4; }
+  body { max-width: 66rem; margin: auto; padding: clamp(1rem,4vw,3rem); }
+  h1 { margin: 0 0 1rem; font-size: clamp(1.4rem,4vw,2.4rem); }
+  fieldset { display: flex; flex-wrap: wrap; gap: 1rem; padding: .8rem; border: 1px solid #34434b; }
+  select { max-width: 100%; margin-inline: .5rem; padding: .35rem; }
+  svg { display: block; width: 100%; border: 1px solid #34434b; background: #161c1f; }
+  #legend { display: flex; flex-wrap: wrap; gap: 1rem; font-size: .9rem; }
+  #legend span::before { content: ''; display: inline-block; width: 1.5rem; height: .2rem; margin-right: .35rem; background: var(--line); vertical-align: middle; }
+</style>
+<h1>CNET synthetic forecast explorer</h1>
+<fieldset aria-label="Select a forecast series">
+  <label>Entity <select id="entity"></select></label>
+  <label>Target <select id="target"></select></label>
+  <label><input id="band" type="checkbox" checked> Q50–Q90 band</label>
+</fieldset>
+<p id="status" role="status"></p>
+<svg id="chart" viewBox="0 0 920 390" role="img" aria-label="Forecast quantiles and mature actuals"></svg>
+<div id="legend">
+  <span style="--line:#7fe1d3">Q50</span><span style="--line:#32bba9">Calibrated Q90</span>
+  <span style="--line:#f8f8f2">Actual</span><span style="--line:#f7c36c">Selected non-ML</span>
+</div>
+<script>
+const byId = id => document.getElementById(id)
+const fields = {q50: '#7fe1d3', q90: '#32bba9', actual: '#f8f8f2', best_non_ml: '#f7c36c'}
+const NS = 'http://www.w3.org/2000/svg'
+function add(tag, props, text) {
+  const item = document.createElementNS(NS, tag)
+  for (const [key, value] of Object.entries(props)) item.setAttribute(key, value)
+  if (text !== undefined) item.textContent = text
+  byId('chart').append(item)
+}
+function draw(rows) {
+  byId('chart').replaceChildren()
+  if (!rows.length) return
+  const points = rows.flatMap(row => Object.keys(fields).map(name => row[name])).filter(Number.isFinite)
+  const low = Math.min(...points)
+  const high = Math.max(...points)
+  const y = value => 345 - 310 * ((value - low) / (high - low || 1))
+  const x = i => 103 + 800 * i / Math.max(1, rows.length - 1)
+  for (let k = 0; k <= 4; k++) {
+    const value = low + (high - low) * k / 4
+    add('line', {x1: 103, x2: 903, y1: y(value), y2: y(value), stroke: '#35434b'})
+    add('text', {x: 94, y: y(value) + 4, fill: '#b2bec5', 'text-anchor': 'end'}, value.toPrecision(4))
+  }
+  if (byId('band').checked) {
+    const upper = rows.map((row, i) => [x(i), y(row.q90)])
+    const lower = rows.map((row, i) => [x(i), y(row.q50)]).reverse()
+    add('polygon', {points: [...upper, ...lower].join(' '), fill: '#32bba933'})
+  }
+  for (const [name, color] of Object.entries(fields)) {
+    let lifted = true
+    const path = rows.map((row, i) => {
+      if (!Number.isFinite(row[name])) { lifted = true; return '' }
+      const line = (lifted ? 'M' : 'L') + x(i) + ',' + y(row[name])
+      lifted = false
+      return line
+    }).join(' ')
+    add('path', {d: path, stroke: color, fill: 'none', 'stroke-width': 2})
+  }
+  const format = epoch => new Date(epoch * 1000).toISOString().slice(11, 16) + ' UTC'
+  add('text', {x: 103, y: 376, fill: '#b2bec5'}, format(rows[0].target_epoch))
+  add('text', {x: 903, y: 376, fill: '#b2bec5', 'text-anchor': 'end'}, format(rows.at(-1).target_epoch))
+}
+let series
+async function refresh() {
+  const query = new URLSearchParams({entity: byId('entity').value, target: byId('target').value})
+  const response = await fetch('/api/forecasts?' + query)
+  if (!response.ok) throw new Error('Forecast data unavailable')
+  series = await response.json()
+  draw(series)
+  const last = series.at(-1)
+  byId('status').textContent = last ? 'Unit ' + last.unit + ' · Baseline ' + last.baseline : 'No points available'
+}
+function failed(error) { byId('status').textContent = error.message }
+fetch('/api/catalog').then(async res => {
+  const data = await res.json()
+  for (const [id, options] of [['entity', data.entities], ['target', data.targets]]) {
+    for (const name of options) byId(id).add(new Option(name, name))
+    byId(id).addEventListener('change', () => refresh().catch(failed))
+  }
+  byId('band').addEventListener('change', () => { if (series) draw(series) })
+  return refresh()
+}).catch(failed)
+</script>
+</html>
