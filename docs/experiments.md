@@ -1,8 +1,12 @@
 # Experimental decisions and limits
 
-## Production forecasting
+## December 2026 rolling evaluation
 
-The selected representative is the seed-19 Agent CPU phase/regime P40 model with the integrated four-arm release. Its common development objective was **2.039765254**. The Longhorn renewal-clock candidate reached **2.038553663** on the same supported comparisons, a **0.0594%** improvement. Its paired traffic metrics moved in the favorable direction. The integrated deployment therefore retained the incumbent pending a substantive system-level gain and temporal verification.
+The [full-history evaluation](validation.md) reports the originally issued forecasts, all twelve limits, three chronological test windows, a matched state removal control, and P40 replay timing. The refit met five limits on average and one in the last window. The [CSV](validation.csv) contains only aggregate measurements. The example workflow uses a separate synthetic panel.
+
+## Earlier production comparison
+
+The selected representative was the seed-19 Agent CPU phase/regime P40 model with the integrated four-arm release. Its common development objective was **2.039765254**. The Longhorn renewal-clock candidate reached **2.038553663** on the same supported comparisons, a **0.0594%** improvement. Its paired traffic metrics moved in the favorable direction. The integrated deployment therefore retained the incumbent pending a substantive system-level gain and temporal verification.
 
 The common development population contained **70 entities, 13 targets, 690 origins, and 388,671 valid cells**. The [12-metric comparison](../README.md#forecast-errors-on-the-common-development-benchmark) shows the selected stateful model and 13 non-ML methods, with row winners and differences from the best shown non-ML score. The full historical evaluation included 19 non-ML methods. The runnable fixture exercises the four causal display baselines and is scored on separate synthetic labels. Independent evaluation and the final temporal gate (G08) are unconfirmed. The research latency gate G07 remains separate from successful operations and the older kernel microbenchmarks.
 

@@ -1,5 +1,13 @@
 # Verification results
 
+## December 2026 refit verification
+
+The final verification covered 36 backbone and 288 specialist training runs including controls and inner fits. It checked training masks and per-epoch cell counts against eligible history. Recomputing scores for the three seeds and their ensemble, with and without state, matched the saved results in five windows (40 comparisons). The ensemble met all coverage requirements. One individual seed missed the per-node CPU requirement on the supplementary weekly window.
+
+P40 tests included 26 forced state restores across regular and recovery windows. The maximum absolute difference from batch output after normalization was 0.00000858. These are replay checks on historical inputs. [Accuracy and timing](validation.md) · [Review the aggregate results](reproduce.md#check-the-published-aggregates)
+
+## Public reference checks
+
 | Check | Result |
 | --- | --- |
 | Public CPU dependency profile | CPython 3.13.5, PyTorch 2.10.0 CPU, NumPy 2.2.6. Both the CPU and the Kubeflow environments passed their dependency consistency checks. |

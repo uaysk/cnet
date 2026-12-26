@@ -54,6 +54,42 @@ sh tools/bootstrap_p40.sh .venv-p40 /path/to/wheelhouse
 .venv-p40/bin/python -B -m tools.optimize --out runs/p40-optimizations.json
 ```
 
+## Check the published aggregates
+
+Run this from the repository root with Python 3. The calculation checks the mean of the three 72-hour windows against the score contract. It requires no private data or GPU.
+
+```bash
+python3 - <<'PY'
+import csv
+import json
+import math
+from pathlib import Path
+
+limits = json.loads(Path('cnet/score_contract.json').read_text())['metrics']
+with Path('docs/validation.csv').open(newline='') as stream:
+    rows = list(csv.DictReader(stream))
+assert len(rows) == len(limits) == 12
+passed = []
+weighted = 0.0
+for i, (row, rule) in enumerate(zip(rows, limits), 1):
+    assert row['metric'] == f'M{i:02d}' and row['definition'] == rule['name']
+    assert float(row['upper']) == rule['upper']
+    assert float(row['weight']) == rule['weight']
+    value = sum(float(row[f'refit_{j}']) for j in (1, 2, 3)) / 3
+    assert math.isclose(value, float(row['refit_mean']), rel_tol=1e-12)
+    ok = value <= rule['upper']
+    assert int(ok) == int(row['passes'])
+    if ok:
+        passed.append(row['metric'])
+    weighted += rule['weight'] * value / rule['upper']
+assert passed == ['M01', 'M03', 'M07', 'M10', 'M12']
+assert round(weighted, 6) == 1.485102
+print(passed, round(weighted, 6))
+PY
+```
+
+Reproducing the original forecasts or block intervals also requires the private telemetry, fitted components and per-origin predictions.
+
 ## Kubeflow and KServe
 
 Compile the pipeline locally with the [Kubeflow Pipelines SDK](https://www.kubeflow.org/docs/components/pipelines/user-guides/components/container-components/). The example runs in prepare, train and review stages with synthetic inputs.

@@ -4,11 +4,24 @@
 
 CNET applies stateful Mamba-3 to network, resource, and Cilium drop telemetry. It includes a Pascal-compatible implementation and a local synthetic workflow for training, forecasting, calibration, evaluation, and review.
 
-## Key findings
+## December 2026 validation
+
+The full-history Mamba-3 refit met **5 of 12 fixed error limits** across three consecutive 72-hour windows. On 6,385,314 eligible measurements, Q50 normalized MAE was **56.02% lower** and Q90 pinball loss was **63.54% lower** than the forecasts originally issued. The previous candidate already used all eligible history and produced identical predictions.
+
+| Window | Weighted loss J ↓ | Limits met |
+| --- | ---: | ---: |
+| Dec 17–20 | 1.475435 | 7/12 |
+| Dec 20–23 | 1.388305 | 6/12 |
+| Dec 23–26 | 1.591567 | 1/12 |
+| **Nine-day mean** | **1.485102** | **5/12** |
+
+The largest errors relative to the limits concerned peak memory and traffic. All five coverage checks passed for the ensemble. These periods were reused during development. [All twelve metrics and uncertainty](docs/validation.md) · [Aggregate CSV](docs/validation.csv) · [Model design](docs/design.md)
+
+## Earlier comparison with non-ML methods
 
 [![CNET model diagram with parallel Mamba-3, TSMixer and expert paths, plus node and workload forecast errors](docs/images/cnet-key-findings-model-en.png)](docs/images/cnet-key-findings-model-en.png)
 
-CNET combines three stateful Mamba-3 branches, TSMixer, and specialized experts to produce Q50 and calibrated Q90 for each target. On the common development benchmark, CNET had the lowest error on 11 of 12 metrics against the 13 non-ML methods shown. [Model design](docs/design.md) · [Evaluation and runtime measurements](docs/experiments.md)
+The earlier benchmark model combined three stateful Mamba-3 branches, TSMixer, and specialized experts to produce Q50 and calibrated Q90 for each target. On the common development benchmark, CNET had the lowest error on 11 of 12 metrics against the 13 non-ML methods shown. [Model design](docs/design.md) · [Evaluation and runtime measurements](docs/experiments.md)
 
 ## Forecast errors on the common development benchmark
 
@@ -26,7 +39,7 @@ Kubeflow Pipelines freezes mature data in chronological splits, refits a candida
 
 The public examples provide a synthetic prepare–train–review pipeline and a KServe deployment manifest. [Kubeflow pipeline](examples/kubeflow_pipeline.py) · [KServe example](deployment/kserve.yaml)
 
-## Project evidence
+## Earlier dashboard and experiment captures
 
 [![Actual CNET dashboard forecast charts with observed values and Q50–Q90 bands](docs/images/cnet-forecast-best-en.png)](docs/images/cnet-forecast-best-en.png)
 

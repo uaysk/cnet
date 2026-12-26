@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>CNET Key Findings</title>
+  <title>CNET · Earlier development benchmark</title>
   <style>
     :root {color-scheme:dark;--page:#111113;--card:#1b1c20;--inset:#24262b;--text:#f5f6f8;
       --muted:#b4b7c2;--teal:#93e8d0;--violet:#cfbfff;--amber:#f0c991;--line:#535761;
@@ -76,9 +76,10 @@
 <body>
 <main>
   <header>
-    <div><h1 data-copy="heading">Key Findings</h1><p data-copy="subtitle">CNET · Stateful forecasts for network traffic, resource use, and drops</p></div>
+    <div><h1 data-copy="heading">Earlier development benchmark</h1><p data-copy="subtitle">CNET · Stateful forecasts for network traffic, resource use, and drops</p></div>
     <p class="headline-note" data-copy="horizons">5- and 15-minute forecasts</p>
   </header>
+  <p><a href="validation.md" data-copy="newer">December 2026 validation · 5 of 12 fixed limits met on 6,385,314 cells</a></p>
   <div class="core">
     <section class="panel">
       <h2 data-copy="architecture">A stateful model with target-specific experts</h2>
@@ -137,7 +138,8 @@
 </main>
 <script>
   const korean = {
-    heading:"주요 시사점",subtitle:"CNET · 상태를 이어 쓰는 네트워크 트래픽·리소스·드롭 예측",horizons:"5분·15분 후 예측",
+    newer:"2026년 12월 검증 · 6,385,314개 셀에서 고정 상한 12개 중 5개 충족",
+    heading:"이전 개발 평가",subtitle:"CNET · 상태를 이어 쓰는 네트워크 트래픽·리소스·드롭 예측",horizons:"5분·15분 후 예측",
     architecture:"상태를 이어 쓰는 모델과 타깃별 전문가",telemetry:"트래픽·리소스·Cilium 드롭",
     input:"다중 시간 해상도의 입력",features:"분 단위 정렬과 관측 가용성 마스크",
     recurrent:"예측 사이에서 재귀 상태를 유지",primary:"주 예측",alarm:"경보",recent:"최근 문맥",
@@ -155,7 +157,7 @@
   }
   if (new URLSearchParams(location.search).get("lang") === "ko") {
     document.documentElement.lang = "ko"
-    document.title = "CNET 주요 시사점"
+    document.title = "CNET · 이전 개발 평가"
     for (const element of document.querySelectorAll("[data-copy]"))
       element.textContent = korean[element.dataset.copy]
   }

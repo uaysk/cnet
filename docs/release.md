@@ -1,4 +1,6 @@
-# Local publication handoff
+# Public release inventory
+
+The December 2026 update adds [aggregate validation results](validation.md) and [per-metric data](validation.csv). The public examples continue to train synthetic fixtures. Aggregate reports include no raw measurements, log messages, operational configuration or weights.
 
 [Tracked file inventory and SHA-256](release-manifest.json) records the explicit public allowlist. The initial Git history contains the assembled source and readmes.
 
