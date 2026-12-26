@@ -39,6 +39,14 @@ Kubeflow Pipelines freezes mature data in chronological splits, refits a candida
 
 The public examples provide a synthetic prepare–train–review pipeline and a KServe deployment manifest. [Kubeflow pipeline](examples/kubeflow_pipeline.py) · [KServe example](deployment/kserve.yaml)
 
+## Forecast dashboard
+
+The operating dashboard has four views for the overview, forecasts, accuracy and service status. Use the watchlist to compare up to five series, then select a metric to inspect its actuals, median forecast and calibrated Q90. Accuracy includes only confirmed forecasts from the latest issued release with observations available at the time of review.
+
+[![CNET overview with a watchlist, Q50 and Q90 chart, and accuracy by family using synthetic data](docs/images/cnet-overview-en.png)](docs/images/cnet-overview-en.png)
+
+*The screenshot uses synthetic data in the deployed interface. Times on the chart mark the end of each forecast window. The blue band spans Q50 to Q90. [How to read the scores](docs/design.md#operating-dashboard)*
+
 ## Earlier dashboard and experiment captures
 
 [![Actual CNET dashboard forecast charts with observed values and Q50–Q90 bands](docs/images/cnet-forecast-best-en.png)](docs/images/cnet-forecast-best-en.png)

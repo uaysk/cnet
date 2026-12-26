@@ -39,6 +39,14 @@ Kubeflow Pipelines는 가용 조건을 충족한 실측을 시간순으로 분�
 
 공개 예제에는 합성 데이터 준비·학습·검토 파이프라인과 KServe 배포 매니페스트가 포함됩니다. [Kubeflow 파이프라인](examples/kubeflow_pipeline.py) · [KServe 예제](deployment/kserve.yaml)
 
+## 예측 대시보드
+
+운영 대시보드에는 개요, 실시간 예측, 정확도, 운영 상태 네 화면이 있습니다. 관심 지표를 최대 다섯 개까지 저장하고, 지표 하나를 선택해 실측과 중앙값 예측, 보정 Q90을 비교할 수 있습니다. 정확도는 최근 발행과 같은 릴리스에서 실측이 공개된 예측만 집계합니다.
+
+[![합성 데이터로 표시한 관심 지표와 Q50·Q90 차트, 분야별 정확도](docs/images/cnet-overview-ko.png)](docs/images/cnet-overview-ko.png)
+
+*운영 화면에 합성 데이터를 넣은 예시입니다. 가로축은 각 예측 구간의 종료 시각입니다. 파란 음영은 Q50과 Q90 사이를 나타냅니다. [지표 해석](docs/design.md#operating-dashboard)*
+
 ## 이전 대시보드와 실험 화면
 
 [![실측 및 Q50–Q90 밴드를 표시한 실제 CNET 예측 차트](docs/images/cnet-forecast-best-ko.png)](docs/images/cnet-forecast-best-ko.png)

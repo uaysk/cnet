@@ -15,7 +15,7 @@ P40 tests included 26 forced state restores across regular and recovery windows.
 | Upstream CPU comparison | The pinned reference passed forward, step, chunk, gradient and restart checks. The 1,536-token replay's maximum output absolute error was (9.76 × 10⁻⁷). |
 | Synthetic end-to-end | 13 targets and 3,683 eligible held-out measurement cells. The model emits Q50 and calibrated Q90 from supplied observation epochs; review retains the existing model. |
 | Example MLOps | Kubeflow IR compiled locally with prepare, train, and review. The KServe configuration was parsed and the V2 HTTP example was exercised on loopback. |
-| UI evidence | English and Korean PNGs document the benchmark findings and CNET dashboard. The Katib evidence is a parallel coordinates chart exported as SVG. |
+| UI evidence | The updated [English](images/cnet-overview-en.png) and [Korean](images/cnet-overview-ko.png) overviews show synthetic inputs in the operating interface. Earlier captures document the prior dashboard and benchmark findings. The Katib chart is an SVG. |
 | Release inventory | Explicit allowlist, staged-blob comparison, text pattern scan and lossless PNG chunk inspection passed. |
 
 Current GPU performance, deployment on a new cluster, and independent accuracy require separate verification. [Reproduce the local checks](reproduce.md)

@@ -49,3 +49,16 @@ The Pascal port keeps the recurrent state, previous K/V, and cumulative angle in
 Training, calibration and test windows are chronological. A target crossing a split boundary is invalid even when its label appears later. Scaling, baselines and the Q90 residual correction are fitted before test scoring. The fixture's selected baselines are persistence, EWMA10, EWMA40, and rolling empirical Q90.
 
 The standalone production dashboard reads confirmed forecast records and keeps historical forecasts beside measured actuals. The local demo implements a smaller explorer and KServe V2 HTTP entry point over the project's synthetic fixture. The sample Kubeflow pipeline exports a review artifact and retains the incumbent configuration.
+
+## Operating dashboard
+
+The four views share an authenticated feed of confirmed issues. Each timestamp marks the end of a 5- or 15-minute forecast window. The chart keeps the median and calibrated Q90 visible while the observation is pending. It leaves gaps for missing timestamps.
+
+Accuracy is computed for the release that produced the latest confirmed issue. Both forecasts and the actual must be present, the target window must have closed and the observation must have been released. Counts and loss sums are pooled across matched samples before division. The dashboard uses the natural units of each family and the [fixed validation limits](validation.md) use separate frozen scales.
+
+| Measure | Reading |
+| --- | --- |
+| Q50 MAE | Mean absolute difference between the actual and the median forecast. |
+| Q90 pinball loss | Mean absolute difference weighted by 0.9 when the actual exceeds Q90 and 0.1 otherwise. |
+| Q90 coverage | Share of actuals at or below Q90, with a reference line at 90%. |
+| Mean Q90 excess | Sum of positive exceedances divided by the number of matched samples. |
