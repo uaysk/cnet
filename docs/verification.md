@@ -20,6 +20,12 @@ The first 24 consecutive issues, from 06:53 through 07:16 KST, yielded 13,656 Q5
 
 An offline CPU check restored the first 23 saved states and reproduced the corresponding forecasts within tolerance. The maximum normalized absolute differences from the P40 were approximately 0.00000061 for Q50 and 0.00000329 for Q90. Authenticated browser tests exercised 36 views with temporary local credentials in Korean and English at widths from 320 to 1440 pixels. Separate HTTPS checks verified the deployed files and rejection of unauthenticated data requests.
 
+### Node network measurements
+
+The collection update restored measurements for all 18 node traffic series. At 08:48 KST on December 27, a separate run of the original evaluation calculation reproduced all 1,920 node observations exactly. The check found no changes to the 61,452 forecast pairs and 45,328 existing observations saved before the update. Recomputing the accuracy measures matched 1,550 groups across all five display ranges. The delayed status snapshot matched all 495 available measurements, including the 18 node traffic measurements.
+
+The latest hour contained measurements for 495 of 569 series. Nine inactive workloads accounted for 72 series. Two node and drop-reason combinations lacked a reported counter. The dashboard kept these 74 series out of the default list. The counts can change as workloads and counters return. Browser checks of the updated interface covered 44 views, including inbound traffic and the unreported counters.
+
 ## Public reference checks
 
 | Check | Result |

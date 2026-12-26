@@ -47,7 +47,9 @@ The public examples provide a synthetic prepare–train–review pipeline and a 
 
 The operating dashboard has four views for the overview, forecasts, accuracy and service status. Use the watchlist to compare up to five series, then select a metric to inspect its actuals, median forecast and calibrated Q90. Accuracy includes only confirmed forecasts from the latest issued release with observations available at the time of review.
 
-Charts start with the available history when a release is new. “Pending” means the observation has yet to arrive. The dashboard marks 18 node network series as “Forecast only” because the live journal lacks matching counters. The default watchlist uses workload series for bandwidth and packet comparisons.
+Each forecast card shows the latest measurement and its target time. The 18 node network series use interface counters for inbound and outbound bandwidth and packet rates. “Pending” means the forecast window is still open or the measurement has yet to arrive.
+
+The main list hides inactive workloads. Select “Unreported” to inspect forecasts for drop reasons with no reported counter. Missing measurements are excluded from accuracy calculations. Series return to the main list when the original source resumes reporting.
 
 [![CNET overview with a watchlist, Q50 and Q90 chart, and accuracy by family using synthetic data](docs/images/cnet-overview-en.png)](docs/images/cnet-overview-en.png)
 
