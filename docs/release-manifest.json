@@ -18,13 +18,13 @@
     },
     {
       "path": "README.ko.md",
-      "bytes": 7941,
-      "sha256": "b2035bcd271e782e3bf88a96dae35bdb12105c9eaadeb9bf813d92b9b005c6cf"
+      "bytes": 8336,
+      "sha256": "1c4af418026b3de84d27e2c4c1f44fab347b7c98c268072ac9479aae97a0c247"
     },
     {
       "path": "README.md",
-      "bytes": 8216,
-      "sha256": "f9d48a7bd2dca13d096eee29c4d8b93144aec280ec20704262074df6981f139b"
+      "bytes": 8532,
+      "sha256": "c3a78ca7cf36bae183d909b442c582d01e1bf4d023b4cd391e8da886080e7e81"
     },
     {
       "path": "UPSTREAM-LICENSE",
@@ -143,8 +143,8 @@
     },
     {
       "path": "docs/design.md",
-      "bytes": 5767,
-      "sha256": "014b8e43ecdfdb0d230f9ca9b6357394eab3f641f2bd5ce7af3709de4f15388b"
+      "bytes": 6454,
+      "sha256": "0e6bd09859f54b10d17c8bbd6f2e4e2c8f40e141f82ddf762d6efce5477e9989"
     },
     {
       "path": "docs/experiments.md",
@@ -268,8 +268,8 @@
     },
     {
       "path": "docs/verification.md",
-      "bytes": 3513,
-      "sha256": "8d047a19da74e48f7f69c7a3338bb296fce81c5d58cbad572eabbef0473ac906"
+      "bytes": 4570,
+      "sha256": "c5a1d67b5c9ef80b4478f59236e9171eb61a2f9cd281fbf360dfc3c2659dd22d"
     },
     {
       "path": "examples/__init__.py",

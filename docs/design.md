@@ -60,6 +60,10 @@ The P40 maintains a separate state for each seed and specialist. A gap ends the 
 
 The four views share an authenticated feed of confirmed issues. Each timestamp marks the end of a 5- or 15-minute forecast window. The chart keeps the median and calibrated Q90 visible while the observation is pending. It leaves gaps for missing timestamps.
 
+The overview opens on one series and keeps up to five pinned series in the browser. Select a watchlist entry to inspect it, or search by metric, node or workload in the forecast view. Choose a range from 1, 3, 6, 12 or 24 hours. The plot trims unused space before the first available point when a release has a short history.
+
+Six network targets on each of three nodes lack matching counters in the operating journal. The 18 forecast-only series remain searchable and retain both quantiles. The dashboard omits the actual and the accuracy link for these series. Default bandwidth and packet selections use workloads with comparable measurements. Previously saved pins take precedence.
+
 Accuracy is computed for the release that produced the latest confirmed issue. Both forecasts and the actual must be present, the target window must have closed and the observation must have been released. Counts and loss sums are pooled across matched samples before division. The dashboard uses the natural units of each family and the [fixed validation limits](validation.md) use separate frozen scales.
 
 | Measure | Reading |

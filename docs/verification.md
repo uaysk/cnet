@@ -14,6 +14,12 @@ The test checked that a modified input failed verification, a repeated request r
 
 The first production forecast from this refit was acknowledged at 06:53 KST on December 27, 2026. The checks matched the acknowledged response, saved checkpoint, observation request and displayed Q50 and Q90 values for all 569 series. The previous model issued the 06:52 forecast. The [historical comparison](validation.md) predates this switch.
 
+### Dashboard checks after activation
+
+The first 24 consecutive issues, from 06:53 through 07:16 KST, yielded 13,656 Q50 and Q90 pairs. Every pair in the chart feed matched the archived response. Recomputing the four [accuracy measures](design.md#operating-dashboard) from 5,260 available observations agreed with all 288 time and target groups across the five selectable ranges. The first delayed status snapshot matched 474 observations from the same release. These counts describe a short integration check. The nine-day evaluation remains the basis for the reported model scores.
+
+An offline CPU check restored the first 23 saved states and reproduced the corresponding forecasts within tolerance. The maximum normalized absolute differences from the P40 were approximately 0.00000061 for Q50 and 0.00000329 for Q90. Authenticated browser tests exercised 36 views with temporary local credentials in Korean and English at widths from 320 to 1440 pixels. Separate HTTPS checks verified the deployed files and rejection of unauthenticated data requests.
+
 ## Public reference checks
 
 | Check | Result |
