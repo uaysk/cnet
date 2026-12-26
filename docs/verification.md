@@ -6,6 +6,14 @@ The final verification covered 36 backbone and 288 specialist training runs incl
 
 P40 tests included 26 forced state restores across regular and recovery windows. The maximum absolute difference from batch output after normalization was 0.00000858. These are replay checks on historical inputs. [Accuracy and timing](validation.md) · [Review the aggregate results](reproduce.md#check-the-published-aggregates)
 
+## Serving checks
+
+The online adapter reconstructed inputs for 120 regular and 120 recovery timestamps. The largest normalized difference from the archived P40 predictions was 0.00000763. A separate three-request test ran in an isolated instance of the serving image with the production GPU settings. The maximum normalized difference between CPU and P40 outputs was 0.00000252.
+
+The test checked that a modified input failed verification, a repeated request returned the same response and the saved state reproduced the response after each restart. It also masked one unavailable group of drop observations and checked that the model suppressed that alert. These checks measure implementation consistency. Forecast accuracy still requires subsequent observations.
+
+The first production forecast from this refit was acknowledged at 06:53 KST on December 27, 2026. The checks matched the acknowledged response, saved checkpoint, observation request and displayed Q50 and Q90 values for all 569 series. The previous model issued the 06:52 forecast. The [historical comparison](validation.md) predates this switch.
+
 ## Public reference checks
 
 | Check | Result |

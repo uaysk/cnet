@@ -10,6 +10,8 @@ The refit reproduced the earlier candidate's predictions bit for bit. Both used 
 | Q50 normalized MAE | 0.10151759 | 0.04464328 | 56.02% |
 | Q90 pinball loss | 0.06445952 | 0.02350170 | 63.54% |
 
+The final fit at the December 23 cutoff began serving on December 27 at 06:53 KST. Results above refer only to the earlier replay windows. The live dashboard starts a separate sample with each serving release. [Serving checks](verification.md#serving-checks)
+
 ## Temporal split
 
 All times are in Korea Standard Time (UTC+9). The three validation windows fall in December 2026. Each window starts at 09:00 and ends just before 09:00 three days later. Training uses all earlier eligible observations beginning November 11. A label must mature and complete its additional one-hour embargo before the cutoff. Each final fit includes the eligible examples from the two days used for inner calibration. Subsequent folds can use newly matured history. The last fit used 43,969 forecast origins.

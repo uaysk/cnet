@@ -4,6 +4,10 @@
 
 CNET applies stateful Mamba-3 to network, resource, and Cilium drop telemetry. It includes a Pascal-compatible implementation and a local synthetic workflow for training, forecasting, calibration, evaluation, and review.
 
+## Current deployment
+
+The full-history Mamba-3 refit began issuing live forecasts on December 27, 2026 at 06:53 KST. The dashboard matched the median and calibrated Q90 for all 569 displayed series to the first confirmed response. It includes only predictions from the same release in the live accuracy view. [Serving checks](docs/verification.md#serving-checks)
+
 ## December 2026 validation
 
 The full-history Mamba-3 refit met **5 of 12 fixed error limits** across three consecutive 72-hour windows. On 6,385,314 eligible measurements, Q50 normalized MAE was **56.02% lower** and Q90 pinball loss was **63.54% lower** than the forecasts originally issued. The previous candidate already used all eligible history and produced identical predictions.

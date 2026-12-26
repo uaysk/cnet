@@ -50,6 +50,12 @@ Training, calibration and test windows are chronological. A target crossing a sp
 
 The standalone production dashboard reads confirmed forecast records and keeps historical forecasts beside measured actuals. The local demo implements a smaller explorer and KServe V2 HTTP entry point over the project's synthetic fixture. The sample Kubeflow pipeline exports a review artifact and retains the incumbent configuration.
 
+## Minute-by-minute inference
+
+The CPU service prepares features from released telemetry and normalized log bins while it waits for the next observation. At the forecast origin, it joins the current observation with the prepared history. The receiver verifies the model release, observation time, request identity, tensor layout and input digest before evaluating the ensemble. This keeps the history for one request from being used for another.
+
+The P40 maintains a separate state for each seed and specialist. A gap ends the contiguous history. Restarting from a committed checkpoint restores the recurrent state, pooling state and most recent response. Repeating that request returns the response already issued. An unavailable drop observation contributes no alarm score.
+
 ## Operating dashboard
 
 The four views share an authenticated feed of confirmed issues. Each timestamp marks the end of a 5- or 15-minute forecast window. The chart keeps the median and calibrated Q90 visible while the observation is pending. It leaves gaps for missing timestamps.
